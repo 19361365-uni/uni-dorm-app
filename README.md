@@ -2,14 +2,14 @@
 Github repository for group 17
 
 
-Team Leader:
+Team Leader: Rotates
 
 Team roles.
 
-Student subsystem = 
-Warden subsystem = 
-Accommodation Office subsystem = 
-Platform Operator subsystem = 
+Student subsystem = Maegan
+Warden subsystem = Anuraag
+Accommodation Office subsystem = Karl
+Platform Operator subsystem = Eduardo
 
 
 Meeting for week 1.
