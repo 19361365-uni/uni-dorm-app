@@ -17,7 +17,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_0zdKSNalEfG4JKE1kYe7Nw"/>
         </children>
         <element xmi:type="uml:UseCase" href="Unidorm_Student.uml#_0zPH0NalEfG4JKE1kYe7Nw"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_0zdKQdalEfG4JKE1kYe7Nw" x="34" y="14"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_0zdKQdalEfG4JKE1kYe7Nw" x="54" y="14" width="161" height="41"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_C4LCMNamEfG4JKE1kYe7Nw" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_C4LCMtamEfG4JKE1kYe7Nw" type="UseCase_NameLabel_CCN"/>
@@ -30,7 +30,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C4LpQ9amEfG4JKE1kYe7Nw"/>
         </children>
         <element xmi:type="uml:UseCase" href="Unidorm_Student.uml#_C3_cANamEfG4JKE1kYe7Nw"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C4LCMdamEfG4JKE1kYe7Nw" x="34" y="374"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C4LCMdamEfG4JKE1kYe7Nw" x="74" y="374" width="181" height="41"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_KD1-sNamEfG4JKE1kYe7Nw" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_KD2lwNamEfG4JKE1kYe7Nw" type="UseCase_NameLabel_CCN"/>
@@ -43,12 +43,90 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KD2lxtamEfG4JKE1kYe7Nw"/>
         </children>
         <element xmi:type="uml:UseCase" href="Unidorm_Student.uml#_KDqYgNamEfG4JKE1kYe7Nw"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KD1-sdamEfG4JKE1kYe7Nw" x="34" y="194"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KD1-sdamEfG4JKE1kYe7Nw" x="54" y="194" width="181" height="41"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UvivkNaqEfG4JKE1kYe7Nw" type="UseCase_Shape_CCN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UvjWoNaqEfG4JKE1kYe7Nw" type="UseCase_NameLabel_CCN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UvjWodaqEfG4JKE1kYe7Nw" type="UseCase_FloatingNameLabel_CCN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_UvjWotaqEfG4JKE1kYe7Nw" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_UvjWo9aqEfG4JKE1kYe7Nw" type="UseCase_ExtensionPointCompartment_CCN">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UvjWpNaqEfG4JKE1kYe7Nw"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UvjWpdaqEfG4JKE1kYe7Nw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UvjWptaqEfG4JKE1kYe7Nw"/>
+        </children>
+        <element xmi:type="uml:UseCase" href="Unidorm_Student.uml#_UvTfANaqEfG4JKE1kYe7Nw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UvivkdaqEfG4JKE1kYe7Nw" x="54" y="74" width="201" height="41"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_c8VK0NaqEfG4JKE1kYe7Nw" type="UseCase_Shape_CCN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_c8VK0taqEfG4JKE1kYe7Nw" type="UseCase_NameLabel_CCN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_c8VK09aqEfG4JKE1kYe7Nw" type="UseCase_FloatingNameLabel_CCN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_c8VK1NaqEfG4JKE1kYe7Nw" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_c8VK1daqEfG4JKE1kYe7Nw" type="UseCase_ExtensionPointCompartment_CCN">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_c8VK1taqEfG4JKE1kYe7Nw"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_c8VK19aqEfG4JKE1kYe7Nw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_c8VK2NaqEfG4JKE1kYe7Nw"/>
+        </children>
+        <element xmi:type="uml:UseCase" href="Unidorm_Student.uml#_c8IWgNaqEfG4JKE1kYe7Nw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_c8VK0daqEfG4JKE1kYe7Nw" x="54" y="134" width="201" height="41"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_47xRMNaqEfG4JKE1kYe7Nw" type="UseCase_Shape_CCN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_47x4QNaqEfG4JKE1kYe7Nw" type="UseCase_NameLabel_CCN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_47x4QdaqEfG4JKE1kYe7Nw" type="UseCase_FloatingNameLabel_CCN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_47x4QtaqEfG4JKE1kYe7Nw" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_47x4Q9aqEfG4JKE1kYe7Nw" type="UseCase_ExtensionPointCompartment_CCN">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_47x4RNaqEfG4JKE1kYe7Nw"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_47x4RdaqEfG4JKE1kYe7Nw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_47x4RtaqEfG4JKE1kYe7Nw"/>
+        </children>
+        <element xmi:type="uml:UseCase" href="Unidorm_Student.uml#_47mSENaqEfG4JKE1kYe7Nw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_47xRMdaqEfG4JKE1kYe7Nw" x="54" y="254" width="241" height="41"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_GThVcNarEfG4JKE1kYe7Nw" type="UseCase_Shape_CCN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_GTh8gNarEfG4JKE1kYe7Nw" type="UseCase_NameLabel_CCN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_GTh8gdarEfG4JKE1kYe7Nw" type="UseCase_FloatingNameLabel_CCN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_GTh8gtarEfG4JKE1kYe7Nw" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_GTh8g9arEfG4JKE1kYe7Nw" type="UseCase_ExtensionPointCompartment_CCN">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_GTh8hNarEfG4JKE1kYe7Nw"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_GTh8hdarEfG4JKE1kYe7Nw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GTh8htarEfG4JKE1kYe7Nw"/>
+        </children>
+        <element xmi:type="uml:UseCase" href="Unidorm_Student.uml#_GTWWUNarEfG4JKE1kYe7Nw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GThVcdarEfG4JKE1kYe7Nw" x="74" y="314" width="181" height="41"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_MbW2YNarEfG4JKE1kYe7Nw" type="UseCase_Shape_CCN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_MbW2YtarEfG4JKE1kYe7Nw" type="UseCase_NameLabel_CCN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_MbW2Y9arEfG4JKE1kYe7Nw" type="UseCase_FloatingNameLabel_CCN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_MbW2ZNarEfG4JKE1kYe7Nw" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_MbW2ZdarEfG4JKE1kYe7Nw" type="UseCase_ExtensionPointCompartment_CCN">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_MbW2ZtarEfG4JKE1kYe7Nw"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_MbW2Z9arEfG4JKE1kYe7Nw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MbW2aNarEfG4JKE1kYe7Nw"/>
+        </children>
+        <element xmi:type="uml:UseCase" href="Unidorm_Student.uml#_MbKCENarEfG4JKE1kYe7Nw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MbW2YdarEfG4JKE1kYe7Nw" x="94" y="437" width="141" height="41"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_RNyDkNarEfG4JKE1kYe7Nw" type="UseCase_Shape_CCN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_RNyDktarEfG4JKE1kYe7Nw" type="UseCase_NameLabel_CCN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_RNyDk9arEfG4JKE1kYe7Nw" type="UseCase_FloatingNameLabel_CCN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_RNyDlNarEfG4JKE1kYe7Nw" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_RNyDldarEfG4JKE1kYe7Nw" type="UseCase_ExtensionPointCompartment_CCN">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_RNyDltarEfG4JKE1kYe7Nw"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_RNyDl9arEfG4JKE1kYe7Nw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RNyDmNarEfG4JKE1kYe7Nw"/>
+        </children>
+        <element xmi:type="uml:UseCase" href="Unidorm_Student.uml#_RNmdYNarEfG4JKE1kYe7Nw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RNyDkdarEfG4JKE1kYe7Nw" x="94" y="494" width="101" height="40"/>
       </children>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mfFiNNakEfG4JKE1kYe7Nw"/>
     </children>
     <element xmi:type="uml:Class" href="Unidorm_Student.uml#_me7xMNakEfG4JKE1kYe7Nw"/>
-    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mfEUEdakEfG4JKE1kYe7Nw" x="160" y="40" width="761" height="481"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mfEUEdakEfG4JKE1kYe7Nw" x="140" y="20" width="781" height="581"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_O1iBgNalEfG4JKE1kYe7Nw" type="Actor_Shape">
     <children xmi:type="notation:DecorationNode" xmi:id="_O1iokNalEfG4JKE1kYe7Nw" type="Actor_NameLabel">
@@ -165,7 +243,7 @@
     <element xmi:type="uml:Association" href="Unidorm_Student.uml#_fK4p4NamEfG4JKE1kYe7Nw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fK9iYtamEfG4JKE1kYe7Nw" points="[100, 260, -643984, -643984]$[220, 130, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fLJvoNamEfG4JKE1kYe7Nw" id="(1.0,0.4)"/>
-    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fLJvodamEfG4JKE1kYe7Nw" id="(0.14084507042253522,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fLJvodamEfG4JKE1kYe7Nw" id="(0.0,0.5121951219512195)"/>
   </edges>
   <edges xmi:type="notation:Connector" xmi:id="_jIcroNamEfG4JKE1kYe7Nw" type="Association_Edge" source="_O1iBgNalEfG4JKE1kYe7Nw" target="_KD1-sNamEfG4JKE1kYe7Nw">
     <children xmi:type="notation:DecorationNode" xmi:id="_jIcro9amEfG4JKE1kYe7Nw" type="Association_NameLabel">
@@ -199,10 +277,12 @@
   </edges>
   <edges xmi:type="notation:Connector" xmi:id="_tKk34NamEfG4JKE1kYe7Nw" type="Association_Edge" source="_WndFsNalEfG4JKE1kYe7Nw" target="_0zdKQNalEfG4JKE1kYe7Nw">
     <children xmi:type="notation:DecorationNode" xmi:id="_tKk349amEfG4JKE1kYe7Nw" type="Association_NameLabel">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_tKk35NamEfG4JKE1kYe7Nw" y="40"/>
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_VbyxkNaqEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_tKk35NamEfG4JKE1kYe7Nw" x="-1" y="38"/>
     </children>
     <children xmi:type="notation:DecorationNode" xmi:id="_tKk35damEfG4JKE1kYe7Nw" type="Association_StereotypeLabel">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_tKk35tamEfG4JKE1kYe7Nw" y="-20"/>
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_Vb8ikNaqEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_tKk35tamEfG4JKE1kYe7Nw" x="1" y="-19"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_tKk34damEfG4JKE1kYe7Nw"/>
     <element xmi:type="uml:Association" href="Unidorm_Student.uml#_tKh0kNamEfG4JKE1kYe7Nw"/>
@@ -212,9 +292,11 @@
   </edges>
   <edges xmi:type="notation:Connector" xmi:id="_uJhzcNamEfG4JKE1kYe7Nw" type="Association_Edge" source="_chs2kNalEfG4JKE1kYe7Nw" target="_KD1-sNamEfG4JKE1kYe7Nw">
     <children xmi:type="notation:DecorationNode" xmi:id="_uJhzc9amEfG4JKE1kYe7Nw" type="Association_NameLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_YtUMsNaqEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
       <layoutConstraint xmi:type="notation:Location" xmi:id="_uJhzdNamEfG4JKE1kYe7Nw" y="40"/>
     </children>
     <children xmi:type="notation:DecorationNode" xmi:id="_uJhzddamEfG4JKE1kYe7Nw" type="Association_StereotypeLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_YtdWoNaqEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
       <layoutConstraint xmi:type="notation:Location" xmi:id="_uJhzdtamEfG4JKE1kYe7Nw" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_uJhzcdamEfG4JKE1kYe7Nw"/>
@@ -222,5 +304,91 @@
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uJhzctamEfG4JKE1kYe7Nw" points="[1000, 300, -643984, -643984]$[352, 300, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uJv14NamEfG4JKE1kYe7Nw" id="(0.0,0.8)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uJv14damEfG4JKE1kYe7Nw" id="(0.9681528662420382,0.6666666666666666)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_sA1r0NaqEfG4JKE1kYe7Nw" type="Association_Edge" source="_O1iBgNalEfG4JKE1kYe7Nw" target="_UvivkNaqEfG4JKE1kYe7Nw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_sA1r09aqEfG4JKE1kYe7Nw" type="Association_NameLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_TH3xsNarEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_sA1r1NaqEfG4JKE1kYe7Nw" y="39"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_sA1r1daqEfG4JKE1kYe7Nw" type="Association_StereotypeLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_TH-fYNarEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_sA1r1taqEfG4JKE1kYe7Nw" x="-1" y="-17"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_sA1r0daqEfG4JKE1kYe7Nw"/>
+    <element xmi:type="uml:Association" href="Unidorm_Student.uml#_sAyBcNaqEfG4JKE1kYe7Nw"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_sA1r0taqEfG4JKE1kYe7Nw" points="[60, 280, -643984, -643984]$[200, 141, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_sBFjcNaqEfG4JKE1kYe7Nw" id="(1.0,0.4)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_sBFjcdaqEfG4JKE1kYe7Nw" id="(0.0,0.5121951219512195)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_uwoS4NaqEfG4JKE1kYe7Nw" type="Association_Edge" source="_O1iBgNalEfG4JKE1kYe7Nw" target="_c8VK0NaqEfG4JKE1kYe7Nw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_uwo58NaqEfG4JKE1kYe7Nw" type="Association_NameLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_TIEmANarEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_uwo58daqEfG4JKE1kYe7Nw" x="1" y="38"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_uwo58taqEfG4JKE1kYe7Nw" type="Association_StereotypeLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_TIIQYNarEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_uwo589aqEfG4JKE1kYe7Nw" x="-2" y="-17"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_uwoS4daqEfG4JKE1kYe7Nw"/>
+    <element xmi:type="uml:Association" href="Unidorm_Student.uml#_uwkogNaqEfG4JKE1kYe7Nw"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uwoS4taqEfG4JKE1kYe7Nw" points="[90, 280, -643984, -643984]$[200, 201, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uw28YNaqEfG4JKE1kYe7Nw" id="(1.0,0.4)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uw28YdaqEfG4JKE1kYe7Nw" id="(0.0,0.5121951219512195)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_EfjdcNarEfG4JKE1kYe7Nw" type="Association_Edge" source="_O1iBgNalEfG4JKE1kYe7Nw" target="_47xRMNaqEfG4JKE1kYe7Nw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Efjdc9arEfG4JKE1kYe7Nw" type="Association_NameLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_TIL6wNarEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_EfjddNarEfG4JKE1kYe7Nw" x="1" y="38"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_EfkEgNarEfG4JKE1kYe7Nw" type="Association_StereotypeLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_TIO-ENarEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_EfkEgdarEfG4JKE1kYe7Nw" x="1" y="-18"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_EfjdcdarEfG4JKE1kYe7Nw"/>
+    <element xmi:type="uml:Association" href="Unidorm_Student.uml#_EfgaINarEfG4JKE1kYe7Nw"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EfjdctarEfG4JKE1kYe7Nw" points="[90, 280, -643984, -643984]$[200, 320, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_EfyG8NarEfG4JKE1kYe7Nw" id="(1.0,0.4)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_EfyG8darEfG4JKE1kYe7Nw" id="(0.0,0.4878048780487805)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_J886QNarEfG4JKE1kYe7Nw" type="Association_Edge" source="_O1iBgNalEfG4JKE1kYe7Nw" target="_GThVcNarEfG4JKE1kYe7Nw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_J89hUNarEfG4JKE1kYe7Nw" type="Association_NameLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_TIRaUNarEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_J89hUdarEfG4JKE1kYe7Nw" x="1" y="38"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_J89hUtarEfG4JKE1kYe7Nw" type="Association_StereotypeLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_TIT2kNarEfG4JKE1kYe7Nw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_J89hU9arEfG4JKE1kYe7Nw" x="1" y="-18"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_J886QdarEfG4JKE1kYe7Nw"/>
+    <element xmi:type="uml:Association" href="Unidorm_Student.uml#_J8528NarEfG4JKE1kYe7Nw"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_J886QtarEfG4JKE1kYe7Nw" points="[-3, 13, 67, -48]$[76, 113, 146, 52]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_J9K8sNarEfG4JKE1kYe7Nw" id="(1.0,0.4)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_J9K8sdarEfG4JKE1kYe7Nw" id="(0.0,0.4878048780487805)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_Zz8oINarEfG4JKE1kYe7Nw" type="Association_Edge" source="_O1iBgNalEfG4JKE1kYe7Nw" target="_MbW2YNarEfG4JKE1kYe7Nw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Zz8oI9arEfG4JKE1kYe7Nw" type="Association_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Zz8oJNarEfG4JKE1kYe7Nw" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Zz8oJdarEfG4JKE1kYe7Nw" type="Association_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Zz8oJtarEfG4JKE1kYe7Nw" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Zz8oIdarEfG4JKE1kYe7Nw"/>
+    <element xmi:type="uml:Association" href="Unidorm_Student.uml#_Zz49wNarEfG4JKE1kYe7Nw"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Zz8oItarEfG4JKE1kYe7Nw" points="[60, 280, -643984, -643984]$[240, 503, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Z0Nt4NarEfG4JKE1kYe7Nw" id="(1.0,0.4)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Z0Nt4darEfG4JKE1kYe7Nw" id="(0.0,0.4878048780487805)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_awyq4NarEfG4JKE1kYe7Nw" type="Association_Edge" source="_EfjdcNarEfG4JKE1kYe7Nw" target="_RNyDkNarEfG4JKE1kYe7Nw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_awyq49arEfG4JKE1kYe7Nw" type="Association_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_awzR8NarEfG4JKE1kYe7Nw" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_awzR8darEfG4JKE1kYe7Nw" type="Association_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_awzR8tarEfG4JKE1kYe7Nw" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_awyq4darEfG4JKE1kYe7Nw"/>
+    <element xmi:type="uml:Association" href="Unidorm_Student.uml#_aww1sNarEfG4JKE1kYe7Nw"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_awyq4tarEfG4JKE1kYe7Nw" points="[60, 280, -643984, -643984]$[240, 560, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aw-4INarEfG4JKE1kYe7Nw" id="(0.072992700729927,0.22388059701492538)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aw-4IdarEfG4JKE1kYe7Nw" id="(0.0,0.5)"/>
   </edges>
 </notation:Diagram>
