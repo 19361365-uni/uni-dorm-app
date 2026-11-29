@@ -170,13 +170,6 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_1ae9ItbpEfG4JKE1kYe7Nw" name="generate pickup code" type="_RJG1wNbpEfG4JKE1kYe7Nw" association="_1aeWENbpEfG4JKE1kYe7Nw"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_1afkMNbpEfG4JKE1kYe7Nw" name="student" type="_O1b64NalEfG4JKE1kYe7Nw" association="_1aeWENbpEfG4JKE1kYe7Nw"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="__uGiANbpEfG4JKE1kYe7Nw" memberEnd="__uKzctbpEfG4JKE1kYe7Nw __uKzc9bpEfG4JKE1kYe7Nw">
-    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="__uKzcNbpEfG4JKE1kYe7Nw" source="org.eclipse.papyrus">
-      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="__uKzcdbpEfG4JKE1kYe7Nw" key="nature" value="UML_Nature"/>
-    </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="__uKzctbpEfG4JKE1kYe7Nw" name="pay rent and fees" type="_mYF8ANbpEfG4JKE1kYe7Nw" association="__uGiANbpEfG4JKE1kYe7Nw"/>
-    <ownedEnd xmi:type="uml:Property" xmi:id="__uKzc9bpEfG4JKE1kYe7Nw" name="payment gateway" type="_aFnOoNalEfG4JKE1kYe7Nw" association="__uGiANbpEfG4JKE1kYe7Nw"/>
-  </packagedElement>
   <packagedElement xmi:type="uml:Association" xmi:id="_qDBmQN03EfG4JKE1kYe7Nw" memberEnd="_qDC0Yd03EfG4JKE1kYe7Nw _qDC0Yt03EfG4JKE1kYe7Nw">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_qDCNUN03EfG4JKE1kYe7Nw" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_qDC0YN03EfG4JKE1kYe7Nw" key="nature" value="UML_Nature"/>
@@ -282,13 +275,6 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_7NWc4N06EfG4JKE1kYe7Nw" name="iot devices" type="_chrBYNalEfG4JKE1kYe7Nw" association="_7NTZkN06EfG4JKE1kYe7Nw"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_7NWc4d06EfG4JKE1kYe7Nw" name="view laundry availability" type="_E5Vr8N05EfG4JKE1kYe7Nw" association="_7NTZkN06EfG4JKE1kYe7Nw"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="__TP7QN06EfG4JKE1kYe7Nw" memberEnd="__TSXgt06EfG4JKE1kYe7Nw __TSXg906EfG4JKE1kYe7Nw">
-    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="__TSXgN06EfG4JKE1kYe7Nw" source="org.eclipse.papyrus">
-      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="__TSXgd06EfG4JKE1kYe7Nw" key="nature" value="UML_Nature"/>
-    </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="__TSXgt06EfG4JKE1kYe7Nw" name="payment gateway" type="_aFnOoNalEfG4JKE1kYe7Nw" association="__TP7QN06EfG4JKE1kYe7Nw"/>
-    <ownedEnd xmi:type="uml:Property" xmi:id="__TSXg906EfG4JKE1kYe7Nw" name="pay for laundry cycle" type="_IX3oUN05EfG4JKE1kYe7Nw" association="__TP7QN06EfG4JKE1kYe7Nw"/>
-  </packagedElement>
   <packagedElement xmi:type="uml:Association" xmi:id="_vwVo0OHhEfG4JKE1kYe7Nw" memberEnd="_vwYsIuHhEfG4JKE1kYe7Nw _vwYsI-HhEfG4JKE1kYe7Nw">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_vwYsIOHhEfG4JKE1kYe7Nw" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_vwYsIeHhEfG4JKE1kYe7Nw" key="nature" value="UML_Nature"/>
@@ -337,5 +323,12 @@
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_BcwVUuHkEfG4JKE1kYe7Nw" name="iot devices" type="_chrBYNalEfG4JKE1kYe7Nw" association="_Bct5EOHkEfG4JKE1kYe7Nw"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_Bcw8YOHkEfG4JKE1kYe7Nw" name="receive laundry cycle alert" type="_4IpssOHjEfG4JKE1kYe7Nw" association="_Bct5EOHkEfG4JKE1kYe7Nw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_JkjrEOt1EfGE9urVd7UW0g" memberEnd="_JkpxsOt1EfGE9urVd7UW0g _Jkpxset1EfGE9urVd7UW0g">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_JkojkOt1EfGE9urVd7UW0g" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_JkpKoOt1EfGE9urVd7UW0g" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_JkpxsOt1EfGE9urVd7UW0g" name="payment gateway" type="_aFnOoNalEfG4JKE1kYe7Nw" association="_JkjrEOt1EfGE9urVd7UW0g"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Jkpxset1EfGE9urVd7UW0g" name="process payment" type="_61Kg0OHkEfG4JKE1kYe7Nw" association="_JkjrEOt1EfGE9urVd7UW0g"/>
   </packagedElement>
 </uml:Model>
