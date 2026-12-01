@@ -331,13 +331,130 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_JkpxsOt1EfGE9urVd7UW0g" name="payment gateway" type="_aFnOoNalEfG4JKE1kYe7Nw" association="_JkjrEOt1EfGE9urVd7UW0g"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_Jkpxset1EfGE9urVd7UW0g" name="process payment" type="_61Kg0OHkEfG4JKE1kYe7Nw" association="_JkjrEOt1EfGE9urVd7UW0g"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Activity" xmi:id="_LFc5MOw9EfG_wsW-O1qJwA" name="Unlock Door with Digital Key" node="_BS6BkO1wEfG_wsW-O1qJwA _ELhNcO1wEfG_wsW-O1qJwA _NlxhYO1wEfG_wsW-O1qJwA" group="_C72KwO1vEfG_wsW-O1qJwA _QyejYO1vEfG_wsW-O1qJwA _TNIA4O1vEfG_wsW-O1qJwA _WGk6QO1vEfG_wsW-O1qJwA">
-    <group xmi:type="uml:ActivityPartition" xmi:id="_C72KwO1vEfG_wsW-O1qJwA" name="Student " node="_BS6BkO1wEfG_wsW-O1qJwA _ELhNcO1wEfG_wsW-O1qJwA"/>
-    <group xmi:type="uml:ActivityPartition" xmi:id="_QyejYO1vEfG_wsW-O1qJwA" name="Mobile App" node="_NlxhYO1wEfG_wsW-O1qJwA"/>
-    <group xmi:type="uml:ActivityPartition" xmi:id="_TNIA4O1vEfG_wsW-O1qJwA" name="Cloud Key Service"/>
-    <group xmi:type="uml:ActivityPartition" xmi:id="_WGk6QO1vEfG_wsW-O1qJwA" name="Electric Door Lock"/>
-    <node xmi:type="uml:InitialNode" xmi:id="_BS6BkO1wEfG_wsW-O1qJwA" name="InitialNode5" inPartition="_C72KwO1vEfG_wsW-O1qJwA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_ELhNcO1wEfG_wsW-O1qJwA" name="Tap Unlock" inPartition="_C72KwO1vEfG_wsW-O1qJwA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_NlxhYO1wEfG_wsW-O1qJwA" name="Request biometric or personal PIN" inPartition="_QyejYO1vEfG_wsW-O1qJwA"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_LFc5MOw9EfG_wsW-O1qJwA" name="Unlock Door with Digital Key" node="_BS6BkO1wEfG_wsW-O1qJwA _ELhNcO1wEfG_wsW-O1qJwA _NlxhYO1wEfG_wsW-O1qJwA _V8U1QO1zEfG_wsW-O1qJwA _qLs4oO1zEfG_wsW-O1qJwA _DVg1sO10EfG_wsW-O1qJwA _6JeugO10EfG_wsW-O1qJwA _udMREO11EfG_wsW-O1qJwA _b1wmcO12EfG_wsW-O1qJwA _otpM8O14EfG_wsW-O1qJwA _Sr1GIO15EfG_wsW-O1qJwA _hs-KEO15EfG_wsW-O1qJwA _cMxbcO16EfG_wsW-O1qJwA _sTsbsO16EfG_wsW-O1qJwA _4L-TcO2JEfG0s6wGk1nCaQ _9dWtgO2JEfG0s6wGk1nCaQ _R8AjAO2KEfG0s6wGk1nCaQ _wxQuAO2MEfG0s6wGk1nCaQ _OH1mcO2NEfG0s6wGk1nCaQ _tZcBIO2NEfG0s6wGk1nCaQ _2gJG8O2NEfG0s6wGk1nCaQ _KlC_sO2OEfG0s6wGk1nCaQ _fLqeYO2OEfG0s6wGk1nCaQ" group="_C72KwO1vEfG_wsW-O1qJwA _QyejYO1vEfG_wsW-O1qJwA _TNIA4O1vEfG_wsW-O1qJwA _WGk6QO1vEfG_wsW-O1qJwA">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_jf16EO1yEfG_wsW-O1qJwA" inPartition="_C72KwO1vEfG_wsW-O1qJwA" target="_ELhNcO1wEfG_wsW-O1qJwA" source="_BS6BkO1wEfG_wsW-O1qJwA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_93N2cO1yEfG_wsW-O1qJwA" target="_NlxhYO1wEfG_wsW-O1qJwA" source="_ELhNcO1wEfG_wsW-O1qJwA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_cWwiEO1zEfG_wsW-O1qJwA" target="_V8U1QO1zEfG_wsW-O1qJwA" source="_NlxhYO1wEfG_wsW-O1qJwA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_u6Y1UO1zEfG_wsW-O1qJwA" target="_qLs4oO1zEfG_wsW-O1qJwA" source="_V8U1QO1zEfG_wsW-O1qJwA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_MeBSUO10EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA" target="_DVg1sO10EfG_wsW-O1qJwA" source="_qLs4oO1zEfG_wsW-O1qJwA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_G6_SIO11EfG_wsW-O1qJwA" target="_6JeugO10EfG_wsW-O1qJwA" source="_DVg1sO10EfG_wsW-O1qJwA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_YmUEYO11EfG_wsW-O1qJwA" name="LiteralString1" value="no"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-s5Z4O11EfG_wsW-O1qJwA" inPartition="_C72KwO1vEfG_wsW-O1qJwA" target="_udMREO11EfG_wsW-O1qJwA" source="_6JeugO10EfG_wsW-O1qJwA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_hJJysO12EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA" target="_b1wmcO12EfG_wsW-O1qJwA" source="_DVg1sO10EfG_wsW-O1qJwA">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_JipJgO14EfG_wsW-O1qJwA" name="OpaqueExpression1">
+        <language>English</language>
+        <body>yes</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_tZjicO14EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA" target="_otpM8O14EfG_wsW-O1qJwA" source="_b1wmcO12EfG_wsW-O1qJwA">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_eHQNUO2JEfG0s6wGk1nCaQ" name="OpaqueExpression1">
+        <language>English</language>
+        <body>no</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_qHyaQO15EfG_wsW-O1qJwA" target="_hs-KEO15EfG_wsW-O1qJwA" source="_b1wmcO12EfG_wsW-O1qJwA">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_4MGNEO16EfG_wsW-O1qJwA" name="OpaqueExpression1">
+        <language>English</language>
+        <body>yes</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_KXkUcO16EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA" target="_Sr1GIO15EfG_wsW-O1qJwA" source="_KXmwsO16EfG_wsW-O1qJwA">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_KXwhsO16EfG_wsW-O1qJwA" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_KXxIwO16EfG_wsW-O1qJwA" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_kjLswO16EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA" target="_kjOJAO16EfG_wsW-O1qJwA" source="_Sr1GIO15EfG_wsW-O1qJwA">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_kjYhEO16EfG_wsW-O1qJwA" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_kjYhEe16EfG_wsW-O1qJwA" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Fjcq4O2KEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA" target="_4L-TcO2JEfG0s6wGk1nCaQ" source="_hs-KEO15EfG_wsW-O1qJwA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_IcFE4O2KEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA" target="_9dWtgO2JEfG0s6wGk1nCaQ" source="_4L-TcO2JEfG0s6wGk1nCaQ">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_MYmk0O2KEfG0s6wGk1nCaQ" name="OpaqueExpression1">
+        <language>English</language>
+        <body>no</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_BB65EO2NEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA" target="_wxQuAO2MEfG0s6wGk1nCaQ" source="_4L-TcO2JEfG0s6wGk1nCaQ">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_F5ZlYO2NEfG0s6wGk1nCaQ" name="OpaqueExpression1">
+        <language>English</language>
+        <body>yes</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_KgxZIO2NEfG0s6wGk1nCaQ" target="_R8AjAO2KEfG0s6wGk1nCaQ" source="_KgzOUO2NEfG0s6wGk1nCaQ">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_Kg_bkO2NEfG0s6wGk1nCaQ" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_Kg_bke2NEfG0s6wGk1nCaQ" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_UopBAO2NEfG0s6wGk1nCaQ" inPartition="_WGk6QO1vEfG_wsW-O1qJwA" target="_UoqPIO2NEfG0s6wGk1nCaQ" source="_R8AjAO2KEfG0s6wGk1nCaQ">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_Uo2cYO2NEfG0s6wGk1nCaQ" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_Uo2cYe2NEfG0s6wGk1nCaQ" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_n2PeUO2NEfG0s6wGk1nCaQ" target="_OH1mcO2NEfG0s6wGk1nCaQ" source="_cMxbcO16EfG_wsW-O1qJwA"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_w6E2UO2NEfG0s6wGk1nCaQ" inPartition="_WGk6QO1vEfG_wsW-O1qJwA" target="_tZcBIO2NEfG0s6wGk1nCaQ" source="_w6GrgO2NEfG0s6wGk1nCaQ">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_w6S4wO2NEfG0s6wGk1nCaQ" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_w6Tf0O2NEfG0s6wGk1nCaQ" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_64Y5kO2NEfG0s6wGk1nCaQ" target="_64aHsO2NEfG0s6wGk1nCaQ" source="_tZcBIO2NEfG0s6wGk1nCaQ">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_64kfwO2NEfG0s6wGk1nCaQ" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_64kfwe2NEfG0s6wGk1nCaQ" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-vE3QO2NEfG0s6wGk1nCaQ" target="_sTsbsO16EfG_wsW-O1qJwA" source="_2gJG8O2NEfG0s6wGk1nCaQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Mk5XkO2OEfG0s6wGk1nCaQ" inPartition="_QyejYO1vEfG_wsW-O1qJwA" target="_KlC_sO2OEfG0s6wGk1nCaQ" source="_sTsbsO16EfG_wsW-O1qJwA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_qnKRUO2OEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA" target="_fLqeYO2OEfG0s6wGk1nCaQ" source="_9dWtgO2JEfG0s6wGk1nCaQ"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_C72KwO1vEfG_wsW-O1qJwA" name="Student " node="_BS6BkO1wEfG_wsW-O1qJwA _ELhNcO1wEfG_wsW-O1qJwA _V8U1QO1zEfG_wsW-O1qJwA _6JeugO10EfG_wsW-O1qJwA _udMREO11EfG_wsW-O1qJwA" edge="_jf16EO1yEfG_wsW-O1qJwA _-s5Z4O11EfG_wsW-O1qJwA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_QyejYO1vEfG_wsW-O1qJwA" name="Mobile App" node="_NlxhYO1wEfG_wsW-O1qJwA _qLs4oO1zEfG_wsW-O1qJwA _DVg1sO10EfG_wsW-O1qJwA _b1wmcO12EfG_wsW-O1qJwA _otpM8O14EfG_wsW-O1qJwA _Sr1GIO15EfG_wsW-O1qJwA _cMxbcO16EfG_wsW-O1qJwA _sTsbsO16EfG_wsW-O1qJwA _KlC_sO2OEfG0s6wGk1nCaQ" edge="_MeBSUO10EfG_wsW-O1qJwA _hJJysO12EfG_wsW-O1qJwA _tZjicO14EfG_wsW-O1qJwA _KXkUcO16EfG_wsW-O1qJwA _kjLswO16EfG_wsW-O1qJwA _Mk5XkO2OEfG0s6wGk1nCaQ"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_TNIA4O1vEfG_wsW-O1qJwA" name="Cloud Key Service" node="_hs-KEO15EfG_wsW-O1qJwA _4L-TcO2JEfG0s6wGk1nCaQ _9dWtgO2JEfG0s6wGk1nCaQ _wxQuAO2MEfG0s6wGk1nCaQ _2gJG8O2NEfG0s6wGk1nCaQ _fLqeYO2OEfG0s6wGk1nCaQ" edge="_Fjcq4O2KEfG0s6wGk1nCaQ _IcFE4O2KEfG0s6wGk1nCaQ _BB65EO2NEfG0s6wGk1nCaQ _qnKRUO2OEfG0s6wGk1nCaQ"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_WGk6QO1vEfG_wsW-O1qJwA" name="Electric Door Lock" node="_R8AjAO2KEfG0s6wGk1nCaQ _OH1mcO2NEfG0s6wGk1nCaQ _tZcBIO2NEfG0s6wGk1nCaQ" edge="_UopBAO2NEfG0s6wGk1nCaQ _w6E2UO2NEfG0s6wGk1nCaQ"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_BS6BkO1wEfG_wsW-O1qJwA" name="InitialNode5" outgoing="_jf16EO1yEfG_wsW-O1qJwA" inPartition="_C72KwO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_ELhNcO1wEfG_wsW-O1qJwA" name="Tap Unlock" incoming="_jf16EO1yEfG_wsW-O1qJwA" outgoing="_93N2cO1yEfG_wsW-O1qJwA" inPartition="_C72KwO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_NlxhYO1wEfG_wsW-O1qJwA" name="Request biometric or personal PIN" incoming="_93N2cO1yEfG_wsW-O1qJwA" outgoing="_cWwiEO1zEfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_V8U1QO1zEfG_wsW-O1qJwA" name="Provide biometric or personal PIN" incoming="_cWwiEO1zEfG_wsW-O1qJwA" outgoing="_u6Y1UO1zEfG_wsW-O1qJwA" inPartition="_C72KwO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_qLs4oO1zEfG_wsW-O1qJwA" name="Identity Verification " incoming="_u6Y1UO1zEfG_wsW-O1qJwA" outgoing="_MeBSUO10EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_DVg1sO10EfG_wsW-O1qJwA" name="Identity Valid?" incoming="_MeBSUO10EfG_wsW-O1qJwA" outgoing="_G6_SIO11EfG_wsW-O1qJwA _hJJysO12EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_6JeugO10EfG_wsW-O1qJwA" name="View error message displayed " incoming="_G6_SIO11EfG_wsW-O1qJwA" outgoing="_-s5Z4O11EfG_wsW-O1qJwA" inPartition="_C72KwO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_udMREO11EfG_wsW-O1qJwA" name="Unlock Failed" incoming="_-s5Z4O11EfG_wsW-O1qJwA" inPartition="_C72KwO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_b1wmcO12EfG_wsW-O1qJwA" name="Network Available??" incoming="_hJJysO12EfG_wsW-O1qJwA" outgoing="_tZjicO14EfG_wsW-O1qJwA _qHyaQO15EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_otpM8O14EfG_wsW-O1qJwA" name="Check cached key" incoming="_tZjicO14EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_KXmwsO16EfG_wsW-O1qJwA" name="" outgoing="_KXkUcO16EfG_wsW-O1qJwA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_KXn-0O16EfG_wsW-O1qJwA" value="1"/>
+      </outputValue>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_Sr1GIO15EfG_wsW-O1qJwA" name="Cached key" incoming="_KXkUcO16EfG_wsW-O1qJwA" outgoing="_kjLswO16EfG_wsW-O1qJwA" inPartition="_QyejYO1vEfG_wsW-O1qJwA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_Sr3iYO15EfG_wsW-O1qJwA" value="1"/>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_hs-KEO15EfG_wsW-O1qJwA" name="Key validation and Authorisation" incoming="_qHyaQO15EfG_wsW-O1qJwA" outgoing="_Fjcq4O2KEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_cMxbcO16EfG_wsW-O1qJwA" name="Send cached token to lock door" outgoing="_n2PeUO2NEfG0s6wGk1nCaQ" inPartition="_QyejYO1vEfG_wsW-O1qJwA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_kjOJAO16EfG_wsW-O1qJwA" name="" incoming="_kjLswO16EfG_wsW-O1qJwA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_kjP-MO16EfG_wsW-O1qJwA" value="1"/>
+      </inputValue>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_sTsbsO16EfG_wsW-O1qJwA" name="Show door unlocked message " incoming="_-vE3QO2NEfG0s6wGk1nCaQ" outgoing="_Mk5XkO2OEfG0s6wGk1nCaQ" inPartition="_QyejYO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_4L-TcO2JEfG0s6wGk1nCaQ" name="Allowed?" incoming="_Fjcq4O2KEfG0s6wGk1nCaQ" outgoing="_IcFE4O2KEfG0s6wGk1nCaQ _BB65EO2NEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_9dWtgO2JEfG0s6wGk1nCaQ" name="Deny and log" incoming="_IcFE4O2KEfG0s6wGk1nCaQ" outgoing="_qnKRUO2OEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_R8AjAO2KEfG0s6wGk1nCaQ" name="Unlock command" incoming="_KgxZIO2NEfG0s6wGk1nCaQ" outgoing="_UopBAO2NEfG0s6wGk1nCaQ" inPartition="_WGk6QO1vEfG_wsW-O1qJwA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_R8DmUO2KEfG0s6wGk1nCaQ" value="1"/>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_wxQuAO2MEfG0s6wGk1nCaQ" name="Send unlock command" incoming="_BB65EO2NEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_KgzOUO2NEfG0s6wGk1nCaQ" name="" outgoing="_KgxZIO2NEfG0s6wGk1nCaQ">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_Kg0ccO2NEfG0s6wGk1nCaQ" value="1"/>
+      </outputValue>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_OH1mcO2NEfG0s6wGk1nCaQ" name="Verify and unlock door" incoming="_n2PeUO2NEfG0s6wGk1nCaQ" inPartition="_WGk6QO1vEfG_wsW-O1qJwA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_UoqPIO2NEfG0s6wGk1nCaQ" name="" incoming="_UopBAO2NEfG0s6wGk1nCaQ">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_UordQO2NEfG0s6wGk1nCaQ" value="1"/>
+      </inputValue>
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_w6GrgO2NEfG0s6wGk1nCaQ" name="" outgoing="_w6E2UO2NEfG0s6wGk1nCaQ">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_w6HSkO2NEfG0s6wGk1nCaQ" value="1"/>
+      </outputValue>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_tZcBIO2NEfG0s6wGk1nCaQ" name="Access log entry" incoming="_w6E2UO2NEfG0s6wGk1nCaQ" outgoing="_64Y5kO2NEfG0s6wGk1nCaQ" inPartition="_WGk6QO1vEfG_wsW-O1qJwA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_tZcBIe2NEfG0s6wGk1nCaQ" value="1"/>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_2gJG8O2NEfG0s6wGk1nCaQ" name="Record access log" outgoing="_-vE3QO2NEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_64aHsO2NEfG0s6wGk1nCaQ" name="" incoming="_64Y5kO2NEfG0s6wGk1nCaQ">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_64bV0O2NEfG0s6wGk1nCaQ" value="1"/>
+      </inputValue>
+    </node>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_KlC_sO2OEfG0s6wGk1nCaQ" name="Door Unlocked " incoming="_Mk5XkO2OEfG0s6wGk1nCaQ" inPartition="_QyejYO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_fLqeYO2OEfG0s6wGk1nCaQ" name="Unlock Failed" incoming="_qnKRUO2OEfG0s6wGk1nCaQ" inPartition="_TNIA4O1vEfG_wsW-O1qJwA"/>
   </packagedElement>
 </uml:Model>
