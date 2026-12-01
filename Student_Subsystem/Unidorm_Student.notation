@@ -2157,4 +2157,12 @@
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_qnpZge2OEfG0s6wGk1nCaQ" id="(0.8,0.6)"/>
     </edges>
   </notation:Diagram>
+  <notation:Diagram xmi:id="_nHr78O2dEfG0s6wGk1nCaQ" type="PapyrusUMLComponentDiagram" name="Student_Architecture" measurementUnit="Pixel">
+    <styles xmi:type="notation:StringValueStyle" xmi:id="_nHr78e2dEfG0s6wGk1nCaQ" name="diagram_compatibility_version" stringValue="1.4.0"/>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_nHr78u2dEfG0s6wGk1nCaQ"/>
+    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_nHr78-2dEfG0s6wGk1nCaQ" diagramKindId="org.eclipse.papyrus.uml.diagram.component.root.package">
+      <owner xmi:type="uml:Model" href="Unidorm_Student.uml#_RuqnQNakEfG4JKE1kYe7Nw"/>
+    </styles>
+    <element xmi:type="uml:Model" href="Unidorm_Student.uml#_RuqnQNakEfG4JKE1kYe7Nw"/>
+  </notation:Diagram>
 </xmi:XMI>
