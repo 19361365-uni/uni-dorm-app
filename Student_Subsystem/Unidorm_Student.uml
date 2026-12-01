@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_RuqnQNakEfG4JKE1kYe7Nw" name="Report Maintenance Issue">
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_RuqnQNakEfG4JKE1kYe7Nw" name="Unidorm_Student">
   <packageImport xmi:type="uml:PackageImport" xmi:id="_RwOGcNakEfG4JKE1kYe7Nw">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
@@ -330,5 +330,14 @@
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_JkpxsOt1EfGE9urVd7UW0g" name="payment gateway" type="_aFnOoNalEfG4JKE1kYe7Nw" association="_JkjrEOt1EfGE9urVd7UW0g"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_Jkpxset1EfGE9urVd7UW0g" name="process payment" type="_61Kg0OHkEfG4JKE1kYe7Nw" association="_JkjrEOt1EfGE9urVd7UW0g"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_LFc5MOw9EfG_wsW-O1qJwA" name="Unlock Door with Digital Key" node="_BS6BkO1wEfG_wsW-O1qJwA _ELhNcO1wEfG_wsW-O1qJwA _NlxhYO1wEfG_wsW-O1qJwA" group="_C72KwO1vEfG_wsW-O1qJwA _QyejYO1vEfG_wsW-O1qJwA _TNIA4O1vEfG_wsW-O1qJwA _WGk6QO1vEfG_wsW-O1qJwA">
+    <group xmi:type="uml:ActivityPartition" xmi:id="_C72KwO1vEfG_wsW-O1qJwA" name="Student " node="_BS6BkO1wEfG_wsW-O1qJwA _ELhNcO1wEfG_wsW-O1qJwA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_QyejYO1vEfG_wsW-O1qJwA" name="Mobile App" node="_NlxhYO1wEfG_wsW-O1qJwA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_TNIA4O1vEfG_wsW-O1qJwA" name="Cloud Key Service"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_WGk6QO1vEfG_wsW-O1qJwA" name="Electric Door Lock"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_BS6BkO1wEfG_wsW-O1qJwA" name="InitialNode5" inPartition="_C72KwO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_ELhNcO1wEfG_wsW-O1qJwA" name="Tap Unlock" inPartition="_C72KwO1vEfG_wsW-O1qJwA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_NlxhYO1wEfG_wsW-O1qJwA" name="Request biometric or personal PIN" inPartition="_QyejYO1vEfG_wsW-O1qJwA"/>
   </packagedElement>
 </uml:Model>
