@@ -465,6 +465,8 @@
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_oisaAO2gEfG0s6wGk1nCaQ" name="Maintenance Ticket Service">
     <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_70CDoO2nEfG0s6wGk1nCaQ" client="_oisaAO2gEfG0s6wGk1nCaQ" supplier="_p2ULwO2lEfG0s6wGk1nCaQ" contract="_p2ULwO2lEfG0s6wGk1nCaQ"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_vK0Q0O3dEfG0s6wGk1nCaQ" client="_oisaAO2gEfG0s6wGk1nCaQ" supplier="_RMAJIO3cEfG0s6wGk1nCaQ" contract="_RMAJIO3cEfG0s6wGk1nCaQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_AKVF8O3eEfG0s6wGk1nCaQ" client="_oisaAO2gEfG0s6wGk1nCaQ" supplier="_hZwKIO3cEfG0s6wGk1nCaQ"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_p2Jl8O2gEfG0s6wGk1nCaQ" name="Parcel Service">
     <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_8mQKwO2nEfG0s6wGk1nCaQ" client="_p2Jl8O2gEfG0s6wGk1nCaQ" supplier="_Ijue0O2nEfG0s6wGk1nCaQ" contract="_Ijue0O2nEfG0s6wGk1nCaQ"/>
@@ -474,10 +476,10 @@
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_1zUikO2gEfG0s6wGk1nCaQ" name="Safety and Messaging Service">
     <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_EQDYQO2pEfG0s6wGk1nCaQ" client="_1zUikO2gEfG0s6wGk1nCaQ" supplier="_5aj1YO2oEfG0s6wGk1nCaQ" contract="_5aj1YO2oEfG0s6wGk1nCaQ"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_-btoAO3dEfG0s6wGk1nCaQ" client="_1zUikO2gEfG0s6wGk1nCaQ" supplier="_AJJsIO3cEfG0s6wGk1nCaQ" contract="_AJJsIO3cEfG0s6wGk1nCaQ"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_5Z8D8O2gEfG0s6wGk1nCaQ" name="API Gateway">
     <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_FKdKMO3ZEfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_-Btl4O3YEfG0s6wGk1nCaQ" contract="_-Btl4O3YEfG0s6wGk1nCaQ"/>
-    <packagedElement xmi:type="uml:Dependency" xmi:id="_BEh80O28EfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_4NosEO2kEfG0s6wGk1nCaQ"/>
     <packagedElement xmi:type="uml:Dependency" xmi:id="_TgEEAO28EfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_etSB0O2lEfG0s6wGk1nCaQ"/>
     <packagedElement xmi:type="uml:Dependency" xmi:id="_V4WKAO28EfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_p2ULwO2lEfG0s6wGk1nCaQ"/>
     <packagedElement xmi:type="uml:Dependency" xmi:id="_XVF00O28EfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_Ijue0O2nEfG0s6wGk1nCaQ"/>
@@ -486,6 +488,8 @@
     <packagedElement xmi:type="uml:Dependency" xmi:id="_bdfNkO28EfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_FNKWMO2oEfG0s6wGk1nCaQ"/>
     <packagedElement xmi:type="uml:Dependency" xmi:id="_cH74wO28EfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_Gd6MYO2oEfG0s6wGk1nCaQ"/>
     <packagedElement xmi:type="uml:Dependency" xmi:id="_ctnYsO28EfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_JZJOcO2oEfG0s6wGk1nCaQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_5jLBMO3cEfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_h4R5MO3cEfG0s6wGk1nCaQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_9dE1gO3dEfG0s6wGk1nCaQ" client="_5Z8D8O2gEfG0s6wGk1nCaQ" supplier="_4NosEO2kEfG0s6wGk1nCaQ"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_DxYY4O2hEfG0s6wGk1nCaQ" name="Authentication and Profile Service">
     <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_NzCxcO2pEfG0s6wGk1nCaQ" client="_DxYY4O2hEfG0s6wGk1nCaQ" supplier="_FNKWMO2oEfG0s6wGk1nCaQ" contract="_FNKWMO2oEfG0s6wGk1nCaQ"/>
@@ -525,4 +529,20 @@
   <packagedElement xmi:type="uml:Interface" xmi:id="_gzN8IO28EfG0s6wGk1nCaQ" name="ITransfer"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_hU67AO28EfG0s6wGk1nCaQ" name="IBilling"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_-Btl4O3YEfG0s6wGk1nCaQ" name="IStudentAPI"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_R88TUO3bEfG0s6wGk1nCaQ" name="Maintenance Service (Warden)">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_ZOW2AO3cEfG0s6wGk1nCaQ" client="_R88TUO3bEfG0s6wGk1nCaQ" supplier="_RMAJIO3cEfG0s6wGk1nCaQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_XVRp8O3bEfG0s6wGk1nCaQ" name="AI Model Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_wpsfEO3cEfG0s6wGk1nCaQ" client="_XVRp8O3bEfG0s6wGk1nCaQ" supplier="_hZwKIO3cEfG0s6wGk1nCaQ" contract="_hZwKIO3cEfG0s6wGk1nCaQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_qWvIsO3bEfG0s6wGk1nCaQ" name="Tenant Configuration Service ">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_6znVYO3cEfG0s6wGk1nCaQ" client="_qWvIsO3bEfG0s6wGk1nCaQ" supplier="_h4R5MO3cEfG0s6wGk1nCaQ" contract="_h4R5MO3cEfG0s6wGk1nCaQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_7TDf4O3bEfG0s6wGk1nCaQ" name="Platform Broadcast Service ">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_PRxREO3cEfG0s6wGk1nCaQ" client="_7TDf4O3bEfG0s6wGk1nCaQ" supplier="_AJJsIO3cEfG0s6wGk1nCaQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_AJJsIO3cEfG0s6wGk1nCaQ" name="IPlatformAlert"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_RMAJIO3cEfG0s6wGk1nCaQ" name="ITicketFeed"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_hZwKIO3cEfG0s6wGk1nCaQ" name="IDefectClassifier"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_h4R5MO3cEfG0s6wGk1nCaQ" name="ITenantConfiguration"/>
 </uml:Model>
