@@ -748,4 +748,264 @@
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_HZMcou_cEfGUrIoSFIhXzA" name="accesslogentry" type="_HS5oYO_REfGUrIoSFIhXzA" association="_HZKncO_cEfGUrIoSFIhXzA"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_1GvuEO_dEfGUrIoSFIhXzA" name="append(entry: KEY_INVALID)">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_yp9tIO_eEfGUrIoSFIhXzA" name="" type="_1GvuEO_dEfGUrIoSFIhXzA"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_b5r90O_fEfGUrIoSFIhXzA" name="" type="_1GvuEO_dEfGUrIoSFIhXzA"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_cTzuAO_fEfGUrIoSFIhXzA" name="" type="_1GvuEO_dEfGUrIoSFIhXzA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_WklW0O_eEfGUrIoSFIhXzA" name=":API Gateway" coveredBy="_t0hWQO_gEfGUrIoSFIhXzA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_YZtscO_eEfGUrIoSFIhXzA" name=":DigitalKeyController" coveredBy="_t0h9UO_gEfGUrIoSFIhXzA _gC3u0O_hEfGUrIoSFIhXzA _mSJ9wO_wEfGunYITSVp3-Q _mSLL4O_wEfGunYITSVp3-Q _3rlHsO_wEfGunYITSVp3-Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_fdbm0O_eEfGUrIoSFIhXzA" name=":DigitalKeyService" coveredBy="_gC5kAO_hEfGUrIoSFIhXzA _p_IjoO_hEfGUrIoSFIhXzA _bial8O_iEfGUrIoSFIhXzA _7BB-YO_hEfGUrIoSFIhXzA _nshyYO_iEfGUrIoSFIhXzA _g-qnsO_sEfGunYITSVp3-Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_lClRcO_eEfGUrIoSFIhXzA" name=":AuthorisationCheck"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_pJgDgO_eEfGUrIoSFIhXzA" name=":CryptographicKeyBinder" coveredBy="_7BDzkO_hEfGUrIoSFIhXzA _nsf9MO_iEfGUrIoSFIhXzA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_sT1RgO_eEfGUrIoSFIhXzA" name=":DigitalKeyRepository" coveredBy="_p_KY0O_hEfGUrIoSFIhXzA _biZ-4O_iEfGUrIoSFIhXzA _p_eh4O_hEfGUrIoSFIhXzA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_vSwrUO_fEfGUrIoSFIhXzA" name=":ElectricDoorLock"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_05LhQO_fEfGUrIoSFIhXzA" name=":AccessLogRepository" coveredBy="_g-rOwO_sEfGunYITSVp3-Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_DQ_7YO_gEfGUrIoSFIhXzA" name=":KeyRevocationHandler"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_t0hWQO_gEfGUrIoSFIhXzA" name="Message17SendEvent" covered="_WklW0O_eEfGUrIoSFIhXzA" message="_t0cdwO_gEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_t0h9UO_gEfGUrIoSFIhXzA" name="Message17ReceiveEvent" covered="_YZtscO_eEfGUrIoSFIhXzA" message="_t0cdwO_gEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_gC3u0O_hEfGUrIoSFIhXzA" name="Message20SendEvent" covered="_YZtscO_eEfGUrIoSFIhXzA" message="_gCyPQO_hEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_gC5kAO_hEfGUrIoSFIhXzA" name="Message20ReceiveEvent" covered="_fdbm0O_eEfGUrIoSFIhXzA" message="_gCyPQO_hEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_p_IjoO_hEfGUrIoSFIhXzA" name="Message23SendEvent" covered="_fdbm0O_eEfGUrIoSFIhXzA" message="_p_DrIO_hEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_p_KY0O_hEfGUrIoSFIhXzA" name="Message23ReceiveEvent" covered="_sT1RgO_eEfGUrIoSFIhXzA" message="_p_DrIO_hEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_p_eh4O_hEfGUrIoSFIhXzA" name="BehaviorExecutionSpecification26" covered="_sT1RgO_eEfGUrIoSFIhXzA" start="_p_KY0O_hEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_biZ-4O_iEfGUrIoSFIhXzA" name="Message36SendEvent" covered="_sT1RgO_eEfGUrIoSFIhXzA" message="_biYwwO_iEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_bial8O_iEfGUrIoSFIhXzA" name="Message36ReceiveEvent" covered="_fdbm0O_eEfGUrIoSFIhXzA" message="_biYwwO_iEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7BB-YO_hEfGUrIoSFIhXzA" name="Message33SendEvent" covered="_fdbm0O_eEfGUrIoSFIhXzA" message="_7A8e0O_hEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7BDzkO_hEfGUrIoSFIhXzA" name="Message33ReceiveEvent" covered="_pJgDgO_eEfGUrIoSFIhXzA" message="_7A8e0O_hEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_nsf9MO_iEfGUrIoSFIhXzA" name="Message36SendEvent" covered="_pJgDgO_eEfGUrIoSFIhXzA" message="_nsXaUO_iEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_nshyYO_iEfGUrIoSFIhXzA" name="Message36ReceiveEvent" covered="_fdbm0O_eEfGUrIoSFIhXzA" message="_nsXaUO_iEfGUrIoSFIhXzA"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_mSJ9wO_wEfGunYITSVp3-Q" name="CombinedFragment50" covered="_YZtscO_eEfGUrIoSFIhXzA" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_mSLL4O_wEfGunYITSVp3-Q" name="InteractionOperand0" covered="_YZtscO_eEfGUrIoSFIhXzA">
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_mSLL4e_wEfGunYITSVp3-Q" name="guard">
+          <specification xmi:type="uml:LiteralString" xmi:id="_2sfCMO_wEfGunYITSVp3-Q" value="[key invalid, revoked or expired]"/>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_3rlHsO_wEfGunYITSVp3-Q" name="InteractionOperand2" covered="_YZtscO_eEfGUrIoSFIhXzA">
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_3rluwO_wEfGunYITSVp3-Q" name="guard"/>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_g-rOwO_sEfGunYITSVp3-Q" name="Message40ReceiveEvent" covered="_05LhQO_fEfGUrIoSFIhXzA" message="_g-mWQO_sEfGunYITSVp3-Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_g-qnsO_sEfGunYITSVp3-Q" name="Message40SendEvent" covered="_fdbm0O_eEfGUrIoSFIhXzA" message="_g-mWQO_sEfGunYITSVp3-Q"/>
+    <message xmi:type="uml:Message" xmi:id="_t0cdwO_gEfGUrIoSFIhXzA" name="unlockDoor(digitalKeyId, doorId, registeredDevice)" receiveEvent="_t0h9UO_gEfGUrIoSFIhXzA" sendEvent="_t0hWQO_gEfGUrIoSFIhXzA"/>
+    <message xmi:type="uml:Message" xmi:id="_gCyPQO_hEfGUrIoSFIhXzA" name="authoriseUnlock(digitalKeyId, doorId, registeredDevice)" receiveEvent="_gC5kAO_hEfGUrIoSFIhXzA" sendEvent="_gC3u0O_hEfGUrIoSFIhXzA"/>
+    <message xmi:type="uml:Message" xmi:id="_p_DrIO_hEfGUrIoSFIhXzA" name="findById(digitalKeyId)" receiveEvent="_p_KY0O_hEfGUrIoSFIhXzA" sendEvent="_p_IjoO_hEfGUrIoSFIhXzA"/>
+    <message xmi:type="uml:Message" xmi:id="_p_gXEu_hEfGUrIoSFIhXzA" name="Message28" messageSort="reply"/>
+    <message xmi:type="uml:Message" xmi:id="_7A8e0O_hEfGUrIoSFIhXzA" name="verify(token, registeredDevice)" receiveEvent="_7BDzkO_hEfGUrIoSFIhXzA" sendEvent="_7BB-YO_hEfGUrIoSFIhXzA"/>
+    <message xmi:type="uml:Message" xmi:id="_biYwwO_iEfGUrIoSFIhXzA" name="key: DigitalKey" messageSort="reply" receiveEvent="_bial8O_iEfGUrIoSFIhXzA" sendEvent="_biZ-4O_iEfGUrIoSFIhXzA"/>
+    <message xmi:type="uml:Message" xmi:id="_nsXaUO_iEfGUrIoSFIhXzA" name="valid: boolean" messageSort="reply" receiveEvent="_nshyYO_iEfGUrIoSFIhXzA" sendEvent="_nsf9MO_iEfGUrIoSFIhXzA"/>
+    <message xmi:type="uml:Message" xmi:id="_g-mWQO_sEfGunYITSVp3-Q" name="append(entry: KEY_INVALID)" receiveEvent="_g-rOwO_sEfGunYITSVp3-Q" sendEvent="_g-qnsO_sEfGunYITSVp3-Q"/>
+    <message xmi:type="uml:Message" xmi:id="_xWo7su_sEfGunYITSVp3-Q"/>
+    <message xmi:type="uml:Message" xmi:id="_-KDj0O_sEfGunYITSVp3-Q" name="isAuthorised(studentAccount, doorId)"/>
+    <message xmi:type="uml:Message" xmi:id="_ImHTAO_tEfGunYITSVp3-Q" name="allowed: boolean" messageSort="reply"/>
+    <message xmi:type="uml:Message" xmi:id="_wjtike_vEfGunYITSVp3-Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_oVdnYO_yEfGqpvkgbnD2Ew" name="Interaction111"/>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_hVGREO_0EfGD3Y7-PUIkWA" name="Interaction112">
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_AizDMO_1EfGD3Y7-PUIkWA" name="API Gateway" coveredBy="_443A4O_1EfGD3Y7-PUIkWA _yckR4PAAEfGfi8fYX58P4A _UjeFwPABEfGfi8fYX58P4A _SqgjkPACEfGfi8fYX58P4A _jefosPADEfGfi8fYX58P4A _wrRzEPADEfGfi8fYX58P4A _6xn7gPAEEfGfi8fYX58P4A _GFnYQPAFEfGfi8fYX58P4A _zgurUPAFEfGfi8fYX58P4A _5mhk4PAFEfGfi8fYX58P4A _h6EhMPAGEfGfi8fYX58P4A"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_EOhHAO_1EfGD3Y7-PUIkWA" name=":DigitalKeyController" coveredBy="_444PAO_1EfGD3Y7-PUIkWA _-_EKIO_1EfGD3Y7-PUIkWA _TUxCgO_3EfGD3Y7-PUIkWA _TUxpkO_3EfGD3Y7-PUIkWA _3sMukO_3EfGD3Y7-PUIkWA _uy6DkPAAEfGfi8fYX58P4A _ycjq0PAAEfGfi8fYX58P4A _UjeFwfABEfGfi8fYX58P4A _YGFQ4PABEfGfi8fYX58P4A _soEHMPABEfGfi8fYX58P4A _soEuQPABEfGfi8fYX58P4A _IkQFQPACEfGfi8fYX58P4A _SqfVcPACEfGfi8fYX58P4A _DUifIPACEfGfi8fYX58P4A _f5GPUfADEfGfi8fYX58P4A _jefBoPADEfGfi8fYX58P4A _wrSaIPADEfGfi8fYX58P4A _5ge5MPADEfGfi8fYX58P4A _2yfMcPAEEfGfi8fYX58P4A _6xmtYPAEEfGfi8fYX58P4A _GFomYPAFEfGfi8fYX58P4A _TPVnkPAFEfGfi8fYX58P4A _tWrj4PAFEfGfi8fYX58P4A _zgs2IPAFEfGfi8fYX58P4A _5mjaEPAFEfGfi8fYX58P4A _A-M9EPAGEfGfi8fYX58P4A _eb9bkPAGEfGfi8fYX58P4A _h6CE8PAGEfGfi8fYX58P4A"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_Gj5C8O_1EfGD3Y7-PUIkWA" name=":DigitalKeyService" coveredBy="_-_FYQO_1EfGD3Y7-PUIkWA _EkEq0O_2EfGD3Y7-PUIkWA _Ud1Y0O_2EfGD3Y7-PUIkWA _aAGHgO_2EfGD3Y7-PUIkWA _gq5yoO_2EfGD3Y7-PUIkWA _xE2AEO_3EfGD3Y7-PUIkWA _7sGSoO_3EfGD3Y7-PUIkWA _Bq0T0O_4EfGD3Y7-PUIkWA _J6ttcO_4EfGD3Y7-PUIkWA _J6u7kO_4EfGD3Y7-PUIkWA _jwc8YO_4EfGD3Y7-PUIkWA _S5SyAO_4EfGD3Y7-PUIkWA _-r_80O_4EfGD3Y7-PUIkWA _mF3fIO_5EfGD3Y7-PUIkWA _rNQ2wO_5EfGD3Y7-PUIkWA _yDqt4O_5EfGD3Y7-PUIkWA _a0VHMO_-EfGfi8fYX58P4A _a0ZYoO_-EfGfi8fYX58P4A _o08iQO_-EfGfi8fYX58P4A _kN7T0O_-EfGfi8fYX58P4A _OV7QUO__EfGfi8fYX58P4A _uy5cgPAAEfGfi8fYX58P4A _YGF38PABEfGfi8fYX58P4A _dZ0bYPABEfGfi8fYX58P4A _j6sucfABEfGfi8fYX58P4A _IkPeMPACEfGfi8fYX58P4A _XjTegPACEfGfi8fYX58P4A _dOW80PACEfGfi8fYX58P4A _3SP8gPACEfGfi8fYX58P4A _f5GPUPADEfGfi8fYX58P4A _5gfgQPADEfGfi8fYX58P4A _CR2BIPAEEfGfi8fYX58P4A _GgZsQPAEEfGfi8fYX58P4A _XsbTYPAEEfGfi8fYX58P4A _XschgPAEEfGfi8fYX58P4A _rdqpQPAEEfGfi8fYX58P4A _wCxzMPAEEfGfi8fYX58P4A _2ydXQPAEEfGfi8fYX58P4A _TPWOoPAFEfGfi8fYX58P4A _lfI_4PAFEfGfi8fYX58P4A _tWqVwPAFEfGfi8fYX58P4A _A-OyQPAGEfGfi8fYX58P4A _R8xXAPAGEfGfi8fYX58P4A _a6HFcPAGEfGfi8fYX58P4A _eb7mYPAGEfGfi8fYX58P4A _3SwS0fACEfGfi8fYX58P4A"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_I-PlgO_1EfGD3Y7-PUIkWA" name=":AuthorisationCheck" coveredBy="_7sIH0O_3EfGD3Y7-PUIkWA _BqzswO_4EfGD3Y7-PUIkWA _dZ1CcPABEfGfi8fYX58P4A _j6sucPABEfGfi8fYX58P4A"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_LFDhAO_1EfGD3Y7-PUIkWA" name=":CryptographicKeyBinder" coveredBy="_aAH8sO_2EfGD3Y7-PUIkWA _gq3WYO_2EfGD3Y7-PUIkWA _-sCZEO_4EfGD3Y7-PUIkWA _mF1p8O_5EfGD3Y7-PUIkWA _XjUFkPACEfGfi8fYX58P4A _dOVHoPACEfGfi8fYX58P4A _rdrQUPAEEfGfi8fYX58P4A _wCxMIPAEEfGfi8fYX58P4A _uZ0gEe_-EfGfi8fYX58P4A"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_OObswO_1EfGD3Y7-PUIkWA" name=":DigitalKeyRepository" coveredBy="_EkGgAO_2EfGD3Y7-PUIkWA _UdzjoO_2EfGD3Y7-PUIkWA _3SRKoPACEfGfi8fYX58P4A _CR32UPAEEfGfi8fYX58P4A _GgZFMPAEEfGfi8fYX58P4A _lfJm8PAFEfGfi8fYX58P4A _3SwS0PACEfGfi8fYX58P4A"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_Q3tcIO_1EfGD3Y7-PUIkWA" name=":ElectricDoorLock" coveredBy="_rNTTAO_5EfGD3Y7-PUIkWA _yDoRoO_5EfGD3Y7-PUIkWA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_S-ficO_1EfGD3Y7-PUIkWA" name=":AccessLogRepository" coveredBy="_xE2nIO_3EfGD3Y7-PUIkWA _jwdjcO_4EfGD3Y7-PUIkWA _o09JUO_-EfGfi8fYX58P4A _OV73YO__EfGfi8fYX58P4A _R8x-EPAGEfGfi8fYX58P4A _a6F3UPAGEfGfi8fYX58P4A"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_eHepEO_1EfGD3Y7-PUIkWA" name=":KeyRevocationHandler"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_443A4O_1EfGD3Y7-PUIkWA" name="Message10SendEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_440koO_1EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_444PAO_1EfGD3Y7-PUIkWA" name="Message10ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_440koO_1EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_-_EKIO_1EfGD3Y7-PUIkWA" name="Message13SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_-_Bt4O_1EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_-_FYQO_1EfGD3Y7-PUIkWA" name="Message13ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_-_Bt4O_1EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_EkEq0O_2EfGD3Y7-PUIkWA" name="Message16SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_EkCOkO_2EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_EkGgAO_2EfGD3Y7-PUIkWA" name="Message16ReceiveEvent" covered="_OObswO_1EfGD3Y7-PUIkWA" message="_EkCOkO_2EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UdzjoO_2EfGD3Y7-PUIkWA" name="Message19SendEvent" covered="_OObswO_1EfGD3Y7-PUIkWA" message="_UdxHYO_2EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Ud1Y0O_2EfGD3Y7-PUIkWA" name="Message19ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_UdxHYO_2EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_aAGHgO_2EfGD3Y7-PUIkWA" name="Message22SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_aADEMO_2EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_aAH8sO_2EfGD3Y7-PUIkWA" name="Message22ReceiveEvent" covered="_LFDhAO_1EfGD3Y7-PUIkWA" message="_aADEMO_2EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_gq3WYO_2EfGD3Y7-PUIkWA" name="Message25SendEvent" covered="_LFDhAO_1EfGD3Y7-PUIkWA" message="_gq0TEO_2EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_gq5yoO_2EfGD3Y7-PUIkWA" name="Message25ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_gq0TEO_2EfGD3Y7-PUIkWA"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_TUxCgO_3EfGD3Y7-PUIkWA" name="CombinedFragment28" covered="_EOhHAO_1EfGD3Y7-PUIkWA" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_TUxpkO_3EfGD3Y7-PUIkWA" name="InteractionOperand0" covered="_EOhHAO_1EfGD3Y7-PUIkWA">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_xE2AEO_3EfGD3Y7-PUIkWA" name="Message29SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_xEzj0O_3EfGD3Y7-PUIkWA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_xE2nIO_3EfGD3Y7-PUIkWA" name="Message29ReceiveEvent" covered="_S-ficO_1EfGD3Y7-PUIkWA" message="_xEzj0O_3EfGD3Y7-PUIkWA"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_TUxpke_3EfGD3Y7-PUIkWA" name="guard">
+          <specification xmi:type="uml:LiteralString" xmi:id="_W5XxsO_3EfGD3Y7-PUIkWA" value="key invalid, revoked or expired"/>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_3sMukO_3EfGD3Y7-PUIkWA" name="InteractionOperand2" covered="_EOhHAO_1EfGD3Y7-PUIkWA">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7sGSoO_3EfGD3Y7-PUIkWA" name="Message30SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_7sCBMO_3EfGD3Y7-PUIkWA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7sIH0O_3EfGD3Y7-PUIkWA" name="Message30ReceiveEvent" covered="_I-PlgO_1EfGD3Y7-PUIkWA" message="_7sCBMO_3EfGD3Y7-PUIkWA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_BqzswO_4EfGD3Y7-PUIkWA" name="Message31SendEvent" covered="_I-PlgO_1EfGD3Y7-PUIkWA" message="_BqxQgO_4EfGD3Y7-PUIkWA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Bq0T0O_4EfGD3Y7-PUIkWA" name="Message31ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_BqxQgO_4EfGD3Y7-PUIkWA"/>
+        <fragment xmi:type="uml:CombinedFragment" xmi:id="_J6ttcO_4EfGD3Y7-PUIkWA" name="CombinedFragment32" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" interactionOperator="alt">
+          <operand xmi:type="uml:InteractionOperand" xmi:id="_J6u7kO_4EfGD3Y7-PUIkWA" name="InteractionOperand0" covered="_Gj5C8O_1EfGD3Y7-PUIkWA">
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jwc8YO_4EfGD3Y7-PUIkWA" name="Message32SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_jwbHMO_4EfGD3Y7-PUIkWA"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jwdjcO_4EfGD3Y7-PUIkWA" name="Message32ReceiveEvent" covered="_S-ficO_1EfGD3Y7-PUIkWA" message="_jwbHMO_4EfGD3Y7-PUIkWA"/>
+            <guard xmi:type="uml:InteractionConstraint" xmi:id="_J6u7ke_4EfGD3Y7-PUIkWA" name="guard">
+              <specification xmi:type="uml:LiteralString" xmi:id="_cq9gYO_4EfGD3Y7-PUIkWA" value="[not authorised or tenancy ended]"/>
+            </guard>
+          </operand>
+          <operand xmi:type="uml:InteractionOperand" xmi:id="_S5SyAO_4EfGD3Y7-PUIkWA" name="InteractionOperand2" covered="_Gj5C8O_1EfGD3Y7-PUIkWA">
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_-r_80O_4EfGD3Y7-PUIkWA" name="Message33SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_-r6dQO_4EfGD3Y7-PUIkWA"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_-sCZEO_4EfGD3Y7-PUIkWA" name="Message33ReceiveEvent" covered="_LFDhAO_1EfGD3Y7-PUIkWA" message="_-r6dQO_4EfGD3Y7-PUIkWA"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mF1p8O_5EfGD3Y7-PUIkWA" name="Message34SendEvent" covered="_LFDhAO_1EfGD3Y7-PUIkWA" message="_mFvjUO_5EfGD3Y7-PUIkWA"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mF3fIO_5EfGD3Y7-PUIkWA" name="Message34ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_mFvjUO_5EfGD3Y7-PUIkWA"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_rNQ2wO_5EfGD3Y7-PUIkWA" name="Message35SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_rNKwIO_5EfGD3Y7-PUIkWA"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_rNTTAO_5EfGD3Y7-PUIkWA" name="Message35ReceiveEvent" covered="_Q3tcIO_1EfGD3Y7-PUIkWA" message="_rNKwIO_5EfGD3Y7-PUIkWA"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_yDoRoO_5EfGD3Y7-PUIkWA" name="Message36SendEvent" covered="_Q3tcIO_1EfGD3Y7-PUIkWA" message="_yDg84O_5EfGD3Y7-PUIkWA"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_yDqt4O_5EfGD3Y7-PUIkWA" name="Message36ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_yDg84O_5EfGD3Y7-PUIkWA"/>
+            <fragment xmi:type="uml:CombinedFragment" xmi:id="_a0VHMO_-EfGfi8fYX58P4A" name="CombinedFragment37" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" interactionOperator="alt">
+              <operand xmi:type="uml:InteractionOperand" xmi:id="_a0ZYoO_-EfGfi8fYX58P4A" name="InteractionOperand0" covered="_Gj5C8O_1EfGD3Y7-PUIkWA">
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_o08iQO_-EfGfi8fYX58P4A" name="Message37SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_o0434O_-EfGfi8fYX58P4A"/>
+                <guard xmi:type="uml:InteractionConstraint" xmi:id="_a0ZYoe_-EfGfi8fYX58P4A" name="guard">
+                  <specification xmi:type="uml:LiteralString" xmi:id="_B-pxoO__EfGfi8fYX58P4A" value="lock unreachable"/>
+                </guard>
+              </operand>
+              <operand xmi:type="uml:InteractionOperand" xmi:id="_kN7T0O_-EfGfi8fYX58P4A" name="InteractionOperand2" covered="_Gj5C8O_1EfGD3Y7-PUIkWA">
+                <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_OV7QUO__EfGfi8fYX58P4A" name="Message38SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_OV40EO__EfGfi8fYX58P4A"/>
+                <guard xmi:type="uml:InteractionConstraint" xmi:id="_kN8h8O_-EfGfi8fYX58P4A" name="guard"/>
+              </operand>
+            </fragment>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_o09JUO_-EfGfi8fYX58P4A" name="Message37ReceiveEvent" covered="_S-ficO_1EfGD3Y7-PUIkWA" message="_o0434O_-EfGfi8fYX58P4A"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_OV73YO__EfGfi8fYX58P4A" name="Message38ReceiveEvent" covered="_S-ficO_1EfGD3Y7-PUIkWA" message="_OV40EO__EfGfi8fYX58P4A"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_uZ0gEe_-EfGfi8fYX58P4A" name="Message43SendEvent" covered="_LFDhAO_1EfGD3Y7-PUIkWA"/>
+            <guard xmi:type="uml:InteractionConstraint" xmi:id="_S5UAIO_4EfGD3Y7-PUIkWA" name="guard"/>
+          </operand>
+        </fragment>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_3sN8sO_3EfGD3Y7-PUIkWA" name="guard"/>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_uy5cgPAAEfGfi8fYX58P4A" name="Message39SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_uy3AQPAAEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_uy6DkPAAEfGfi8fYX58P4A" name="Message39ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_uy3AQPAAEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ycjq0PAAEfGfi8fYX58P4A" name="Message42SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_ycgngPAAEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_yckR4PAAEfGfi8fYX58P4A" name="Message42ReceiveEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_ycgngPAAEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UjeFwPABEfGfi8fYX58P4A" name="Message45SendEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_UjcQkPABEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UjeFwfABEfGfi8fYX58P4A" name="Message45ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_UjcQkPABEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_YGFQ4PABEfGfi8fYX58P4A" name="Message48SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_YGEp0PABEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_YGF38PABEfGfi8fYX58P4A" name="Message48ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_YGEp0PABEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_dZ0bYPABEfGfi8fYX58P4A" name="Message51SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_dZymMPABEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_dZ1CcPABEfGfi8fYX58P4A" name="Message51ReceiveEvent" covered="_I-PlgO_1EfGD3Y7-PUIkWA" message="_dZymMPABEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_j6sucPABEfGfi8fYX58P4A" name="Message54SendEvent" covered="_I-PlgO_1EfGD3Y7-PUIkWA" message="_j6q5QPABEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_j6sucfABEfGfi8fYX58P4A" name="Message54ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_j6q5QPABEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_soEHMPABEfGfi8fYX58P4A" name="CombinedFragment57" covered="_EOhHAO_1EfGD3Y7-PUIkWA" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_soEuQPABEfGfi8fYX58P4A" name="InteractionOperand0" covered="_EOhHAO_1EfGD3Y7-PUIkWA">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_IkPeMPACEfGfi8fYX58P4A" name="Message58SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_IkOQEPACEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_IkQFQPACEfGfi8fYX58P4A" name="Message58ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_IkOQEPACEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_SqfVcPACEfGfi8fYX58P4A" name="Message59SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_Sqac8PACEfGfi8fYX58P4A"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_soEuQfABEfGfi8fYX58P4A" name="guard">
+          <specification xmi:type="uml:LiteralString" xmi:id="_-deCgPABEfGfi8fYX58P4A" value="tenancy not active"/>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_DUifIPACEfGfi8fYX58P4A" name="InteractionOperand3" covered="_EOhHAO_1EfGD3Y7-PUIkWA">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XjTegPACEfGfi8fYX58P4A" name="Message61SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_XjS3cPACEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XjUFkPACEfGfi8fYX58P4A" name="Message61ReceiveEvent" covered="_LFDhAO_1EfGD3Y7-PUIkWA" message="_XjS3cPACEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_dOVHoPACEfGfi8fYX58P4A" name="Message62SendEvent" covered="_LFDhAO_1EfGD3Y7-PUIkWA" message="_dOQPIPACEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_dOW80PACEfGfi8fYX58P4A" name="Message62ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_dOQPIPACEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3SP8gPACEfGfi8fYX58P4A" name="Message63SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_3SNgQPACEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3SRKoPACEfGfi8fYX58P4A" name="Message63ReceiveEvent" covered="_OObswO_1EfGD3Y7-PUIkWA" message="_3SNgQPACEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_f5GPUPADEfGfi8fYX58P4A" name="Message76SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_f5FBMPADEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_f5GPUfADEfGfi8fYX58P4A" name="Message76ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_f5FBMPADEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jefBoPADEfGfi8fYX58P4A" name="Message79SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_jedMcPADEfGfi8fYX58P4A"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_DUjGMPACEfGfi8fYX58P4A" name="guard">
+          <specification xmi:type="uml:LiteralString" xmi:id="_EFPjUPACEfGfi8fYX58P4A" value="else"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_SqgjkPACEfGfi8fYX58P4A" name="Message59ReceiveEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_Sqac8PACEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jefosPADEfGfi8fYX58P4A" name="Message79ReceiveEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_jedMcPADEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wrRzEPADEfGfi8fYX58P4A" name="Message81SendEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_wrP94PADEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wrSaIPADEfGfi8fYX58P4A" name="Message81ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_wrP94PADEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_5ge5MPADEfGfi8fYX58P4A" name="Message84SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_5gdrEPADEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_5gfgQPADEfGfi8fYX58P4A" name="Message84ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_5gdrEPADEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_CR2BIPAEEfGfi8fYX58P4A" name="Message87SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_CRxIoPAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_CR32UPAEEfGfi8fYX58P4A" name="Message87ReceiveEvent" covered="_OObswO_1EfGD3Y7-PUIkWA" message="_CRxIoPAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_GgZFMPAEEfGfi8fYX58P4A" name="Message90SendEvent" covered="_OObswO_1EfGD3Y7-PUIkWA" message="_GgX3EPAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_GgZsQPAEEfGfi8fYX58P4A" name="Message90ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_GgX3EPAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_XsbTYPAEEfGfi8fYX58P4A" name="CombinedFragment93" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" interactionOperator="loop">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_XschgPAEEfGfi8fYX58P4A" name="InteractionOperand0" covered="_Gj5C8O_1EfGD3Y7-PUIkWA">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_rdqpQPAEEfGfi8fYX58P4A" name="Message94SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_rdo0EPAEEfGfi8fYX58P4A"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wCxzMPAEEfGfi8fYX58P4A" name="Message96ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_wCvW8PAEEfGfi8fYX58P4A"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_XschgfAEEfGfi8fYX58P4A" name="guard">
+          <specification xmi:type="uml:LiteralString" xmi:id="_nqIGMPAEEfGfi8fYX58P4A" value="for each active key"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_rdrQUPAEEfGfi8fYX58P4A" name="Message94ReceiveEvent" covered="_LFDhAO_1EfGD3Y7-PUIkWA" message="_rdo0EPAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wCxMIPAEEfGfi8fYX58P4A" name="Message96SendEvent" covered="_LFDhAO_1EfGD3Y7-PUIkWA" message="_wCvW8PAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2ydXQPAEEfGfi8fYX58P4A" name="Message98SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_2yXQoPAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2yfMcPAEEfGfi8fYX58P4A" name="Message98ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_2yXQoPAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_6xmtYPAEEfGfi8fYX58P4A" name="Message101SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_6xkRIPAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_6xn7gPAEEfGfi8fYX58P4A" name="Message101ReceiveEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_6xkRIPAEEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_GFnYQPAFEfGfi8fYX58P4A" name="Message104SendEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_GFk8APAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_GFomYPAFEfGfi8fYX58P4A" name="Message104ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_GFk8APAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_TPVnkPAFEfGfi8fYX58P4A" name="Message107SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_TPUZcPAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_TPWOoPAFEfGfi8fYX58P4A" name="Message107ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_TPUZcPAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_lfI_4PAFEfGfi8fYX58P4A" name="Message110SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_lfHKsPAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_lfJm8PAFEfGfi8fYX58P4A" name="Message110ReceiveEvent" covered="_OObswO_1EfGD3Y7-PUIkWA" message="_lfHKsPAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_tWqVwPAFEfGfi8fYX58P4A" name="Message115SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_tWogkPAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_tWrj4PAFEfGfi8fYX58P4A" name="Message115ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_tWogkPAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zgs2IPAFEfGfi8fYX58P4A" name="Message118SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_zgrA8PAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zgurUPAFEfGfi8fYX58P4A" name="Message118ReceiveEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_zgrA8PAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_5mhk4PAFEfGfi8fYX58P4A" name="Message121SendEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_5mehkPAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_5mjaEPAFEfGfi8fYX58P4A" name="Message121ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_5mehkPAFEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_A-M9EPAGEfGfi8fYX58P4A" name="Message124SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_A-Kg0PAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_A-OyQPAGEfGfi8fYX58P4A" name="Message124ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_A-Kg0PAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_R8xXAPAGEfGfi8fYX58P4A" name="Message127SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_R8vh0PAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_R8x-EPAGEfGfi8fYX58P4A" name="Message127ReceiveEvent" covered="_S-ficO_1EfGD3Y7-PUIkWA" message="_R8vh0PAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_a6F3UPAGEfGfi8fYX58P4A" name="Message130SendEvent" covered="_S-ficO_1EfGD3Y7-PUIkWA" message="_a6C0APAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_a6HFcPAGEfGfi8fYX58P4A" name="Message130ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_a6C0APAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_eb7mYPAGEfGfi8fYX58P4A" name="Message133SendEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_eb5xMPAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_eb9bkPAGEfGfi8fYX58P4A" name="Message133ReceiveEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_eb5xMPAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_h6CE8PAGEfGfi8fYX58P4A" name="Message136SendEvent" covered="_EOhHAO_1EfGD3Y7-PUIkWA" message="_h59zgPAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_h6EhMPAGEfGfi8fYX58P4A" name="Message136ReceiveEvent" covered="_AizDMO_1EfGD3Y7-PUIkWA" message="_h59zgPAGEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3SwS0PACEfGfi8fYX58P4A" name="Message68SendEvent" covered="_OObswO_1EfGD3Y7-PUIkWA" message="_3SvrwPACEfGfi8fYX58P4A"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3SwS0fACEfGfi8fYX58P4A" name="Message68ReceiveEvent" covered="_Gj5C8O_1EfGD3Y7-PUIkWA" message="_3SvrwPACEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_440koO_1EfGD3Y7-PUIkWA" name="unlockDoor(digitalKeyId, doorId, registeredDevice)" receiveEvent="_444PAO_1EfGD3Y7-PUIkWA" sendEvent="_443A4O_1EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_-_Bt4O_1EfGD3Y7-PUIkWA" name="authoriseUnlock(digitalKeyId, doorId, registeredDevice)" receiveEvent="_-_FYQO_1EfGD3Y7-PUIkWA" sendEvent="_-_EKIO_1EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_EkCOkO_2EfGD3Y7-PUIkWA" name="findById(digitalKeyId)" receiveEvent="_EkGgAO_2EfGD3Y7-PUIkWA" sendEvent="_EkEq0O_2EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_UdxHYO_2EfGD3Y7-PUIkWA" name="key: DigitalKey" messageSort="reply" receiveEvent="_Ud1Y0O_2EfGD3Y7-PUIkWA" sendEvent="_UdzjoO_2EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_aADEMO_2EfGD3Y7-PUIkWA" name="verify(token, registeredDevice)" receiveEvent="_aAH8sO_2EfGD3Y7-PUIkWA" sendEvent="_aAGHgO_2EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_gq0TEO_2EfGD3Y7-PUIkWA" name="valid: boolean" messageSort="reply" receiveEvent="_gq5yoO_2EfGD3Y7-PUIkWA" sendEvent="_gq3WYO_2EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_xEzj0O_3EfGD3Y7-PUIkWA" name="append(entry: DENIED_INVALID)" receiveEvent="_xE2nIO_3EfGD3Y7-PUIkWA" sendEvent="_xE2AEO_3EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_7sCBMO_3EfGD3Y7-PUIkWA" name="isAuthorised(studentAccount, doorId)" receiveEvent="_7sIH0O_3EfGD3Y7-PUIkWA" sendEvent="_7sGSoO_3EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_BqxQgO_4EfGD3Y7-PUIkWA" name="allowed: boolean" messageSort="reply" receiveEvent="_Bq0T0O_4EfGD3Y7-PUIkWA" sendEvent="_BqzswO_4EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_jwbHMO_4EfGD3Y7-PUIkWA" name="append(entry: DENIED_UNAUTHORISED)" receiveEvent="_jwdjcO_4EfGD3Y7-PUIkWA" sendEvent="_jwc8YO_4EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_-r6dQO_4EfGD3Y7-PUIkWA" name="sign(payload)" receiveEvent="_-sCZEO_4EfGD3Y7-PUIkWA" sendEvent="_-r_80O_4EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_mFvjUO_5EfGD3Y7-PUIkWA" name="signature: String" messageSort="reply" receiveEvent="_mF3fIO_5EfGD3Y7-PUIkWA" sendEvent="_mF1p8O_5EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_rNKwIO_5EfGD3Y7-PUIkWA" name="sendUnlock(command)" receiveEvent="_rNTTAO_5EfGD3Y7-PUIkWA" sendEvent="_rNQ2wO_5EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_yDg84O_5EfGD3Y7-PUIkWA" name="sent: boolean" messageSort="reply" receiveEvent="_yDqt4O_5EfGD3Y7-PUIkWA" sendEvent="_yDoRoO_5EfGD3Y7-PUIkWA"/>
+    <message xmi:type="uml:Message" xmi:id="_o0434O_-EfGfi8fYX58P4A" name="append(entry: LOCK_UNREACHABLE)" receiveEvent="_o09JUO_-EfGfi8fYX58P4A" sendEvent="_o08iQO_-EfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_OV40EO__EfGfi8fYX58P4A" name="append(entry: UNLOCKED)" receiveEvent="_OV73YO__EfGfi8fYX58P4A" sendEvent="_OV7QUO__EfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_uy3AQPAAEfGfi8fYX58P4A" name="result: UnlockResult" messageSort="reply" receiveEvent="_uy6DkPAAEfGfi8fYX58P4A" sendEvent="_uy5cgPAAEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_ycgngPAAEfGfi8fYX58P4A" name="result: UnlockResult" messageSort="reply" receiveEvent="_yckR4PAAEfGfi8fYX58P4A" sendEvent="_ycjq0PAAEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_UjcQkPABEfGfi8fYX58P4A" name="requestKey(studentId, deviceId)" receiveEvent="_UjeFwfABEfGfi8fYX58P4A" sendEvent="_UjeFwPABEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_YGEp0PABEfGfi8fYX58P4A" name="issueKey(studentId, deviceId)" receiveEvent="_YGF38PABEfGfi8fYX58P4A" sendEvent="_YGFQ4PABEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_dZymMPABEfGfi8fYX58P4A" name="isTenancyActive(studentId)" receiveEvent="_dZ1CcPABEfGfi8fYX58P4A" sendEvent="_dZ0bYPABEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_j6q5QPABEfGfi8fYX58P4A" name="active: boolean" messageSort="reply" receiveEvent="_j6sucfABEfGfi8fYX58P4A" sendEvent="_j6sucPABEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_IkOQEPACEfGfi8fYX58P4A" name="denied" messageSort="reply" receiveEvent="_IkQFQPACEfGfi8fYX58P4A" sendEvent="_IkPeMPACEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_Sqac8PACEfGfi8fYX58P4A" name="denied" messageSort="reply" receiveEvent="_SqgjkPACEfGfi8fYX58P4A" sendEvent="_SqfVcPACEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_XjS3cPACEfGfi8fYX58P4A" name="sign(payload)" receiveEvent="_XjUFkPACEfGfi8fYX58P4A" sendEvent="_XjTegPACEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_dOQPIPACEfGfi8fYX58P4A" name="token: String" messageSort="reply" receiveEvent="_dOW80PACEfGfi8fYX58P4A" sendEvent="_dOVHoPACEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_3SNgQPACEfGfi8fYX58P4A" name="save(key: DigitalKey)" receiveEvent="_3SRKoPACEfGfi8fYX58P4A" sendEvent="_3SP8gPACEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_3SvrwPACEfGfi8fYX58P4A" name="Message68" messageSort="reply" receiveEvent="_3SwS0fACEfGfi8fYX58P4A" sendEvent="_3SwS0PACEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_f5FBMPADEfGfi8fYX58P4A" name="key: DigitalKey" messageSort="reply" receiveEvent="_f5GPUfADEfGfi8fYX58P4A" sendEvent="_f5GPUPADEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_jedMcPADEfGfi8fYX58P4A" name="token: String" messageSort="reply" receiveEvent="_jefosPADEfGfi8fYX58P4A" sendEvent="_jefBoPADEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_wrP94PADEfGfi8fYX58P4A" name="getOfflineKeys(studentId, deviceId)" receiveEvent="_wrSaIPADEfGfi8fYX58P4A" sendEvent="_wrRzEPADEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_5gdrEPADEfGfi8fYX58P4A" name="issueOfflineKeys(studentId, deviceId)" receiveEvent="_5gfgQPADEfGfi8fYX58P4A" sendEvent="_5ge5MPADEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_CRxIoPAEEfGfi8fYX58P4A" name="findByStudent(studentId)" receiveEvent="_CR32UPAEEfGfi8fYX58P4A" sendEvent="_CR2BIPAEEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_GgX3EPAEEfGfi8fYX58P4A" name="keys: List&lt;DigitalKey>" messageSort="reply" receiveEvent="_GgZsQPAEEfGfi8fYX58P4A" sendEvent="_GgZFMPAEEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_rdo0EPAEEfGfi8fYX58P4A" name="sign(payload)" receiveEvent="_rdrQUPAEEfGfi8fYX58P4A" sendEvent="_rdqpQPAEEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_wCvW8PAEEfGfi8fYX58P4A" name="token: String" messageSort="reply" receiveEvent="_wCxzMPAEEfGfi8fYX58P4A" sendEvent="_wCxMIPAEEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_2yXQoPAEEfGfi8fYX58P4A" name="offlineKeys: List&lt;DigitalKey>" messageSort="reply" receiveEvent="_2yfMcPAEEfGfi8fYX58P4A" sendEvent="_2ydXQPAEEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_6xkRIPAEEfGfi8fYX58P4A" name="offlineKeys" messageSort="reply" receiveEvent="_6xn7gPAEEfGfi8fYX58P4A" sendEvent="_6xmtYPAEEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_GFk8APAFEfGfi8fYX58P4A" name="revokeKey(keyId)" receiveEvent="_GFomYPAFEfGfi8fYX58P4A" sendEvent="_GFnYQPAFEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_TPUZcPAFEfGfi8fYX58P4A" name="revoke(keyId)" receiveEvent="_TPWOoPAFEfGfi8fYX58P4A" sendEvent="_TPVnkPAFEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_lfHKsPAFEfGfi8fYX58P4A" name="updateStatus(keyId, REVOKED)" receiveEvent="_lfJm8PAFEfGfi8fYX58P4A" sendEvent="_lfI_4PAFEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_tWogkPAFEfGfi8fYX58P4A" name="revoked: boolean" messageSort="reply" receiveEvent="_tWrj4PAFEfGfi8fYX58P4A" sendEvent="_tWqVwPAFEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_zgrA8PAFEfGfi8fYX58P4A" name="revoked: boolean" messageSort="reply" receiveEvent="_zgurUPAFEfGfi8fYX58P4A" sendEvent="_zgs2IPAFEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_5mehkPAFEfGfi8fYX58P4A" name="getAccessLog(studentId, fromDate, toDate)" receiveEvent="_5mjaEPAFEfGfi8fYX58P4A" sendEvent="_5mhk4PAFEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_A-Kg0PAGEfGfi8fYX58P4A" name="queryLog(studentId, fromDate, toDate)" receiveEvent="_A-OyQPAGEfGfi8fYX58P4A" sendEvent="_A-M9EPAGEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_R8vh0PAGEfGfi8fYX58P4A" name="find(studentId, fromDate, toDate)" receiveEvent="_R8x-EPAGEfGfi8fYX58P4A" sendEvent="_R8xXAPAGEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_a6C0APAGEfGfi8fYX58P4A" name="entries: List&lt;AccessLogEntry>" messageSort="reply" receiveEvent="_a6HFcPAGEfGfi8fYX58P4A" sendEvent="_a6F3UPAGEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_eb5xMPAGEfGfi8fYX58P4A" name="entries" messageSort="reply" receiveEvent="_eb9bkPAGEfGfi8fYX58P4A" sendEvent="_eb7mYPAGEfGfi8fYX58P4A"/>
+    <message xmi:type="uml:Message" xmi:id="_h59zgPAGEfGfi8fYX58P4A" name="entries" messageSort="reply" receiveEvent="_h6EhMPAGEfGfi8fYX58P4A" sendEvent="_h6CE8PAGEfGfi8fYX58P4A"/>
+  </packagedElement>
 </uml:Model>
