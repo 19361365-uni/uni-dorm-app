@@ -516,7 +516,13 @@
   <packagedElement xmi:type="uml:Component" xmi:id="_Mzy0kO2hEfG0s6wGk1nCaQ" name="Student Mobile App">
     <packagedElement xmi:type="uml:Dependency" xmi:id="_C0bG8O3ZEfG0s6wGk1nCaQ" client="_Mzy0kO2hEfG0s6wGk1nCaQ" supplier="_-Btl4O3YEfG0s6wGk1nCaQ"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_4NosEO2kEfG0s6wGk1nCaQ" name="IDigitalKey"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_4NosEO2kEfG0s6wGk1nCaQ" name="IDigitalKey">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_cAauYO_TEfGUrIoSFIhXzA" name="issueDigitalKey(studentAccount : String, registeredDevice : String) : DigitalKey"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_iaf14O_TEfGUrIoSFIhXzA" name="unlockDoor(digitalKeyId : String, doorId : String, registeredDevice : String) : UnlockResult"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_lHjSAO_TEfGUrIoSFIhXzA" name="downloadOfflineKey(digitalKeyId : String, registeredDevice : String) : DigitalKey"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_oJTy0O_TEfGUrIoSFIhXzA" name="revokeDigitalKey(digitalKeyId : String) : boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_qYtCkO_TEfGUrIoSFIhXzA" name="viewAccessHistory(studentAccount : String) : List&lt;AccessLogEntry>"/>
+  </packagedElement>
   <packagedElement xmi:type="uml:Interface" xmi:id="_etSB0O2lEfG0s6wGk1nCaQ" name="IVisitorPass"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_p2ULwO2lEfG0s6wGk1nCaQ" name="IMaintenance"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_Ijue0O2nEfG0s6wGk1nCaQ" name="IParcel"/>
@@ -545,4 +551,201 @@
   <packagedElement xmi:type="uml:Interface" xmi:id="_RMAJIO3cEfG0s6wGk1nCaQ" name="ITicketFeed"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_hZwKIO3cEfG0s6wGk1nCaQ" name="IDefectClassifier"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_h4R5MO3cEfG0s6wGk1nCaQ" name="ITenantConfiguration"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_udGzgO_QEfGUrIoSFIhXzA" name="DigitalKeyController">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_JN2x0O_UEfGUrIoSFIhXzA" name="digitalKeyService : DigitalKeyService"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_KCI8MO_ZEfGUrIoSFIhXzA" name="digitalkeyservice" type="_1PBMMO_QEfGUrIoSFIhXzA" association="_KCC1kO_ZEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KCKKUO_ZEfGUrIoSFIhXzA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KCKKUe_ZEfGUrIoSFIhXzA" value="1"/>
+    </ownedAttribute>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_1p53wO_YEfGUrIoSFIhXzA" client="_udGzgO_QEfGUrIoSFIhXzA" supplier="_4NosEO2kEfG0s6wGk1nCaQ" contract="_4NosEO2kEfG0s6wGk1nCaQ"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_NOZ2IO_UEfGUrIoSFIhXzA" name="issueDigitalKey(studentAccount : String, registeredDevice : String) : DigitalKey"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_PFbpMO_UEfGUrIoSFIhXzA" name="unlockDoor(digitalKeyId : String, doorId : String, registeredDevice : String) : UnlockResult"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_RB5V4O_UEfGUrIoSFIhXzA" name="downloadOfflineKey(digitalKeyId : String, registeredDevice : String) : DigitalKey"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Sq9lcO_UEfGUrIoSFIhXzA" name="revokeDigitalKey(digitalKeyId : String) : boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_U2NVAO_UEfGUrIoSFIhXzA" name="viewAccessHistory(studentAccount : String) : List&lt;AccessLogEntry>"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_1PBMMO_QEfGUrIoSFIhXzA" name="DigitalKeyService">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_a6-T0O_UEfGUrIoSFIhXzA" name="authorisationCheck : AuthorisationCheck"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_eWxFQO_UEfGUrIoSFIhXzA" name="cryptographicKeyBinder : CryptographicKeyBinder"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_gFvvkO_UEfGUrIoSFIhXzA" name="electricDoorLock : ElectricDoorLock"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ih1XgO_UEfGUrIoSFIhXzA" name="keyRevocationHandler : KeyRevocationHandler"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_kz3rkO_UEfGUrIoSFIhXzA" name="digitalKeyRepository : DigitalKeyRepository"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_m5RR0O_UEfGUrIoSFIhXzA" name="accessLogRepository : AccessLogRepository"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Rms50u_ZEfGUrIoSFIhXzA" name="authorisationcheck" type="_C7AbEO_REfGUrIoSFIhXzA" association="_RmqdkO_ZEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_RmuvAO_ZEfGUrIoSFIhXzA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_RmuvAe_ZEfGUrIoSFIhXzA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_kOetQu_ZEfGUrIoSFIhXzA" name="cryptographickeybinder" type="_D_1VIO_REfGUrIoSFIhXzA" association="_kOeGMO_ZEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kOetQ-_ZEfGUrIoSFIhXzA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kOetRO_ZEfGUrIoSFIhXzA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qBOvAu_ZEfGUrIoSFIhXzA" name="electricdoorlock" type="_Et6jIO_REfGUrIoSFIhXzA" association="_qBOH8O_ZEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qBPWEO_ZEfGUrIoSFIhXzA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_qBPWEe_ZEfGUrIoSFIhXzA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_6XVawu_ZEfGUrIoSFIhXzA" name="keyrevocationhandler" type="_L3_kMO_REfGUrIoSFIhXzA" association="_6XS-gO_ZEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6XWo4O_ZEfGUrIoSFIhXzA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6XWo4e_ZEfGUrIoSFIhXzA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_LQ28ou_aEfGUrIoSFIhXzA" name="digitalkeyrepository" type="_KEwsAO_REfGUrIoSFIhXzA" association="_LQ2VkO_aEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_LQ4x0O_aEfGUrIoSFIhXzA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LQ5Y4O_aEfGUrIoSFIhXzA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_bfdSMu_aEfGUrIoSFIhXzA" name="accesslogrepository" type="_31UgEO_QEfGUrIoSFIhXzA" association="_bfcEEO_aEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_bfd5QO_aEfGUrIoSFIhXzA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_bfd5Qe_aEfGUrIoSFIhXzA" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_qf3lEO_UEfGUrIoSFIhXzA" name="issueKey(studentAccount : String, registeredDevice : String) : DigitalKey"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_sEWPkO_UEfGUrIoSFIhXzA" name="authoriseUnlock(digitalKeyId : String, doorId : String, registeredDevice : String) : UnlockResult"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_vmC0sO_UEfGUrIoSFIhXzA" name="issueOfflineKeys(studentAccount : String, registeredDevice : String) : List&lt;DigitalKey>"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_yZLDoO_UEfGUrIoSFIhXzA" name="revoke(digitalKeyId : String) : boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_0b_P8O_UEfGUrIoSFIhXzA" name="queryLog(studentAccount : String) : List&lt;AccessLogEntry>"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_31UgEO_QEfGUrIoSFIhXzA" name="AccessLogRepository">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qDRrgu_bEfGUrIoSFIhXzA" name="accesslogentry" type="_HS5oYO_REfGUrIoSFIhXzA" association="_qDPPQO_bEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0sWjAO_bEfGUrIoSFIhXzA" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0sWjAe_bEfGUrIoSFIhXzA" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_RA3wQO_WEfGUrIoSFIhXzA" name="append(accessLogEntry : AccessLogEntry) : AccessLogEntry"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Stcm0O_WEfGUrIoSFIhXzA" name="findByStudent(studentAccount : String) : List&lt;AccessLogEntry>"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_C7AbEO_REfGUrIoSFIhXzA" name="AuthorisationCheck">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_JfzoAO_VEfGUrIoSFIhXzA" name="isAuthorised(studentAccount : String, doorId : String) : boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_LrW5kO_VEfGUrIoSFIhXzA" name="isTenancyActive(studentAccount : String) : boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_D_1VIO_REfGUrIoSFIhXzA" name="CryptographicKeyBinder">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_UuE3QO_VEfGUrIoSFIhXzA" name="privateKey : String"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Y6ks4O_VEfGUrIoSFIhXzA" name="sign(payload : String) : String"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_aVzUwO_VEfGUrIoSFIhXzA" name="verify(token : String, registeredDevice : String) : boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Et6jIO_REfGUrIoSFIhXzA" name="ElectricDoorLock">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_kCNIoO_VEfGUrIoSFIhXzA" name="sendUnlock(command : UnlockCommand) : boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_HS5oYO_REfGUrIoSFIhXzA" name="AccessLogEntry">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_vxjPMO_WEfGUrIoSFIhXzA" name="entryId : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_xFzFUO_WEfGUrIoSFIhXzA" name="digitalKeyId : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_yvDiIO_WEfGUrIoSFIhXzA" name="doorId : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_0Je4wO_WEfGUrIoSFIhXzA" name="timestamp : DateTime"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_1lMo0O_WEfGUrIoSFIhXzA" name="outcome : UnlockResult"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_3NI3AO_WEfGUrIoSFIhXzA" name="failureReason : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_HZL1ku_cEfGUrIoSFIhXzA" name="result" type="_Os4tsO_REfGUrIoSFIhXzA" association="_HZKncO_cEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HZMcoO_cEfGUrIoSFIhXzA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_HZMcoe_cEfGUrIoSFIhXzA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_KEwsAO_REfGUrIoSFIhXzA" name="DigitalKeyRepository">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_rOA1wu_aEfGUrIoSFIhXzA" name="digitalkey" type="_Mm4qgO_REfGUrIoSFIhXzA" association="_rOAOsO_aEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_9pi88O_aEfGUrIoSFIhXzA" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_9pjkAO_aEfGUrIoSFIhXzA" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_IErRUO_WEfGUrIoSFIhXzA" name="save(digitalKey : DigitalKey) : DigitalKey"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_JhUOcO_WEfGUrIoSFIhXzA" name="findById(digitalKeyId : String) : DigitalKey"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_LIx7gO_WEfGUrIoSFIhXzA" name="findActiveByStudent(studentAccount : String) : List&lt;DigitalKey>"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_LRiBIO_REfGUrIoSFIhXzA" name="UnlockCommand">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_pe6o8O_VEfGUrIoSFIhXzA" name="doorId : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sHvFUO_VEfGUrIoSFIhXzA" name="digitalKeyId : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_t_vv0O_VEfGUrIoSFIhXzA" name="signedToken : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_v3QEAO_VEfGUrIoSFIhXzA" name="issuedAt : DateTime"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_L3_kMO_REfGUrIoSFIhXzA" name="KeyRevocationHandler">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_2PnUQO_VEfGUrIoSFIhXzA" name="publishRevocation(digitalKeyId : String) : void"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_4XMr0O_VEfGUrIoSFIhXzA" name="pushToLocks(digitalKeyId : String) : void"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Mm4qgO_REfGUrIoSFIhXzA" name="DigitalKey">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Z5jBIO_WEfGUrIoSFIhXzA" name="digitalKeyId : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_bbptEO_WEfGUrIoSFIhXzA" name="studentAccount : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_c85dYO_WEfGUrIoSFIhXzA" name="registeredDevice : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_eoL6gO_WEfGUrIoSFIhXzA" name="doorIds : List&lt;String>"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_hysHoO_WEfGUrIoSFIhXzA" name="issuedAt : DateTime"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_jS2S0O_WEfGUrIoSFIhXzA" name="expiresAt : DateTime"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_lK4LcO_WEfGUrIoSFIhXzA" name="status : KeyStatus"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_nNY1wO_WEfGUrIoSFIhXzA" name="signedToken : String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_99ZQke_bEfGUrIoSFIhXzA" name="status" type="_QTEoYO_REfGUrIoSFIhXzA" association="_99WNQO_bEfGUrIoSFIhXzA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_99bFwO_bEfGUrIoSFIhXzA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_99bs0O_bEfGUrIoSFIhXzA" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_pYk68O_WEfGUrIoSFIhXzA" name="isValid(at : DateTime) : boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_rTKYUO_WEfGUrIoSFIhXzA" name="isAuthorisedFor(doorId : String) : boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_Os4tsO_REfGUrIoSFIhXzA" name="UnlockResult">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_D1BkkO_XEfGUrIoSFIhXzA" name="UNLOCKED"/>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_GW_yEO_XEfGUrIoSFIhXzA" name="DENIED_UNAUTHORISED"/>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_JD9uoO_XEfGUrIoSFIhXzA" name="DENIED_EXPIRED"/>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_KqfAgO_XEfGUrIoSFIhXzA" name="DENIED_REVOKED"/>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_N8x3sO_XEfGUrIoSFIhXzA" name="DENIED_DEVICE_MISMATCH"/>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_PjxDoO_XEfGUrIoSFIhXzA" name="LOCK_UNREACHABLE"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_QTEoYO_REfGUrIoSFIhXzA" name="KeyStatus">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="__AEn0O_WEfGUrIoSFIhXzA" name="ACTIVE"/>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_A366QO_XEfGUrIoSFIhXzA" name="REVOKED"/>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_CRkNwO_XEfGUrIoSFIhXzA" name="EXPIRED"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_KCC1kO_ZEfGUrIoSFIhXzA" memberEnd="_KCI8MO_ZEfGUrIoSFIhXzA _KCKKUu_ZEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_KCHuEO_ZEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KCHuEe_ZEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_KCKKUu_ZEfGUrIoSFIhXzA" name="digitalkeycontroller" type="_udGzgO_QEfGUrIoSFIhXzA" association="_KCC1kO_ZEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_RmqdkO_ZEfGUrIoSFIhXzA" memberEnd="_Rms50u_ZEfGUrIoSFIhXzA _RmuvAu_ZEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Rms50O_ZEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Rms50e_ZEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_RmuvAu_ZEfGUrIoSFIhXzA" name="digitalkeyservice" type="_1PBMMO_QEfGUrIoSFIhXzA" association="_RmqdkO_ZEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_kOeGMO_ZEfGUrIoSFIhXzA" memberEnd="_kOetQu_ZEfGUrIoSFIhXzA _kOetRe_ZEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kOetQO_ZEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_kOetQe_ZEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_kOetRe_ZEfGUrIoSFIhXzA" name="digitalkeyservice" type="_1PBMMO_QEfGUrIoSFIhXzA" association="_kOeGMO_ZEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_qBOH8O_ZEfGUrIoSFIhXzA" memberEnd="_qBOvAu_ZEfGUrIoSFIhXzA _qBPWEu_ZEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_qBOvAO_ZEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_qBOvAe_ZEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_qBPWEu_ZEfGUrIoSFIhXzA" name="digitalkeyservice" type="_1PBMMO_QEfGUrIoSFIhXzA" association="_qBOH8O_ZEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_0gRgwO_ZEfGUrIoSFIhXzA" client="_Et6jIO_REfGUrIoSFIhXzA" supplier="_LRiBIO_REfGUrIoSFIhXzA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6XS-gO_ZEfGUrIoSFIhXzA" memberEnd="_6XVawu_ZEfGUrIoSFIhXzA _6XWo4u_ZEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_6XVawO_ZEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_6XVawe_ZEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_6XWo4u_ZEfGUrIoSFIhXzA" name="digitalkeyservice" type="_1PBMMO_QEfGUrIoSFIhXzA" association="_6XS-gO_ZEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_LQ2VkO_aEfGUrIoSFIhXzA" memberEnd="_LQ28ou_aEfGUrIoSFIhXzA _LQ5Y4e_aEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_LQ28oO_aEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_LQ28oe_aEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_LQ5Y4e_aEfGUrIoSFIhXzA" name="digitalkeyservice" type="_1PBMMO_QEfGUrIoSFIhXzA" association="_LQ2VkO_aEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_bfcEEO_aEfGUrIoSFIhXzA" memberEnd="_bfdSMu_aEfGUrIoSFIhXzA _bfegUO_aEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_bfdSMO_aEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_bfdSMe_aEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_bfegUO_aEfGUrIoSFIhXzA" name="digitalkeyservice" type="_1PBMMO_QEfGUrIoSFIhXzA" association="_bfcEEO_aEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_rOAOsO_aEfGUrIoSFIhXzA" memberEnd="_rOA1wu_aEfGUrIoSFIhXzA _rOA1xe_aEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_rOA1wO_aEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_rOA1we_aEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_rOA1xe_aEfGUrIoSFIhXzA" name="digitalkeyrepository" type="_KEwsAO_REfGUrIoSFIhXzA" association="_rOAOsO_aEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_qDPPQO_bEfGUrIoSFIhXzA" memberEnd="_qDRrgu_bEfGUrIoSFIhXzA _qDTgsu_bEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_qDRrgO_bEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_qDRrge_bEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_qDTgsu_bEfGUrIoSFIhXzA" name="accesslogrepository" type="_31UgEO_QEfGUrIoSFIhXzA" association="_qDPPQO_bEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_99WNQO_bEfGUrIoSFIhXzA" memberEnd="_99ZQke_bEfGUrIoSFIhXzA _99bs0e_bEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_99YpgO_bEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_99ZQkO_bEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_99bs0e_bEfGUrIoSFIhXzA" name="digitalkey" type="_Mm4qgO_REfGUrIoSFIhXzA" association="_99WNQO_bEfGUrIoSFIhXzA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_HZKncO_cEfGUrIoSFIhXzA" memberEnd="_HZL1ku_cEfGUrIoSFIhXzA _HZMcou_cEfGUrIoSFIhXzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HZL1kO_cEfGUrIoSFIhXzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_HZL1ke_cEfGUrIoSFIhXzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_HZMcou_cEfGUrIoSFIhXzA" name="accesslogentry" type="_HS5oYO_REfGUrIoSFIhXzA" association="_HZKncO_cEfGUrIoSFIhXzA"/>
+  </packagedElement>
 </uml:Model>
